@@ -979,18 +979,6 @@ SUMMARY:「清洁！大作战」
 DESCRIPTION:https://ys.mihoyo.com/main/news/detail/119466\n\n网页活动
 END:VEVENT
 BEGIN:VEVENT
-UID:gi-event-43be709b
-DTSTAMP:20250905T201015Z
-DTSTART;TZID=Asia/Shanghai:20211015T180000
-DTEND;TZID=Asia/Shanghai:20211025T115900
-SUMMARY:「镜花听世」
-DESCRIPTION:稻妻事件结束后，万叶随南十字一同返回璃月。
- 但最近，行走在璃月山间的他突然传回简讯，拜托船员
- 们帮忙留意旅行者的行踪。莫非，他遇上了什么麻烦…
- ？\n\nhttps://bbs.mihoyo.com/ys/article/10893236\n\n常规活动,音游,
- 剧情,小道具获取
-END:VEVENT
-BEGIN:VEVENT
 UID:gi-event-43d33991
 DTSTAMP:20250905T201015Z
 DTSTART;TZID=Asia/Shanghai:20220715T180000
@@ -5015,5 +5003,16 @@ DESCRIPTION:「秋沙钱汤」的两位食梦貘员工来到了「悠悠度
  的行列，尽情「粉碎压力」吧！\n\nhttps://wiki.biligame.com/ys
  /%E3%80%8C%E5%8E%8B%E5%8A%9B%E6%96%B9%E5%9D%97%E7%B2%89%E7%A2%8E%E8%AE%A1%
  E5%88%92%E3%80%8D\n\n常规活动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-f157fd7a
+DTSTAMP:20261129T062608Z
+DTSTART;TZID=Asia/Shanghai:20261127T180000
+DTEND;TZID=Asia/Shanghai:20261207T115900
+SUMMARY:「厉影定格录」
+DESCRIPTION:热衷于钻研摄制技巧的叶斯菲莉向你和派蒙提出
+ 了合作的邀请，希望你们协助她，为至冬带来振奋人心
+ 的影像力量…\n\nhttps://wiki.biligame.com/ys/%E3%80%8C%E5%8E%89%E5%B
+ D%B1%E5%AE%9A%E6%A0%BC%E5%BD%95%E3%80%8D\n\n常规活动
 END:VEVENT
 END:VCALENDAR
