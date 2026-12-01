@@ -1,5 +1,5 @@
 import { assertEquals } from '@std/assert';
-import { defaultHttpRetryWithBackoffOption, RetryableHttpError, retryCall } from './BaseUtil.ts';
+import { defaultHttpRetryWithBackoffOption, RetryableHttpError, retryCall, timeout } from './BaseUtil.ts';
 import { assertInstanceOf } from '@std/assert/instance-of';
 
 const noDealyRetryOption = { ...defaultHttpRetryWithBackoffOption, baseDelayMs: 3 };
@@ -47,7 +47,7 @@ Deno.test('retryCall - stops retrying on first success', async () => {
   });
 
   assertEquals(res.status, 200);
-  assertEquals(calls, lastErrIndex);
+  assertEquals(calls, lastErrIndex + 1);
 });
 
 Deno.test('retryCall - Retryable HTTP status: retries', async () => {
@@ -109,9 +109,9 @@ Deno.test('retryCall - TCP timeout: retries', async () => {
 
 Deno.test('retryCall - Abort error: retries', async () => {
   let calls = 0;
-  const controller = new AbortController();
   const fn = async () => {
     calls++;
+    const controller = new AbortController();
     controller.abort();
     controller.signal.throwIfAborted();
     return new Response('never');
@@ -126,6 +126,28 @@ Deno.test('retryCall - Abort error: retries', async () => {
 
   assertInstanceOf(actualErr, DOMException);
   assertEquals(actualErr.name, 'AbortError');
+  assertEquals(calls, 1 + testMaxRetryAttempt);
+});
+
+Deno.test('retryCall - Timeout error: retries', async () => {
+  let calls = 0;
+  const fn = async () => {
+    calls++;
+    const signal = AbortSignal.timeout(0);
+    await timeout(1);
+    signal.throwIfAborted();
+    return new Response('never');
+  };
+
+  let actualErr;
+  try {
+    await retryCall(fn, noDealyRetryOption);
+  } catch (err) {
+    actualErr = err;
+  }
+
+  assertInstanceOf(actualErr, DOMException);
+  assertEquals(actualErr.name, 'TimeoutError');
   assertEquals(calls, 1 + testMaxRetryAttempt);
 });
 

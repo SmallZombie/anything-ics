@@ -6,7 +6,7 @@ async function getAllCharacters(): Promise<CharacterType[]> {
   // 米游社wiki没有角色上线日期，还得是b站wiki
   const charactersData = await retryFetch(
     'https://wiki.biligame.com/zzz/api.php?action=ask&query=[[分类:角色]][[实装日期::!未实装]]|?实装日期|?生日|limit=1000&format=json',
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     query: {
       results: {

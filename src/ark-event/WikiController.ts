@@ -32,7 +32,7 @@ async function getAllEvents(): Promise<EventType[]> {
   // 最后发现是我不会用，错怪prts了，我才是那个笨比 T T
   const eventsData = await retryFetch(
     'https://prts.wiki/api.php?action=ask&query=[[分类:有活动信息的页面]][[!分类:愚人节活动]]|?活动开始时间|?活动结束时间|?分类|?官网链接|limit=1000&format=json',
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     query: {
       results: {

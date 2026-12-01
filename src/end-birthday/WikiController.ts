@@ -6,7 +6,7 @@ async function getAllCharacters(): Promise<CharacterType[]> {
   // 获取最新版本
   const versionResult = await retryFetch(
     `https://data.akedata.wiki/manifest.json?t=${new Date().getTime()}`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     latest: string;
   };
@@ -16,7 +16,7 @@ async function getAllCharacters(): Promise<CharacterType[]> {
   // 获取角色表
   const characterTableResult = await retryFetch(
     `https://data.akedata.wiki/public/${latestGameVersion}/${latestHotfixVersion}/TableCfg/CharacterTable.json`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.text());
   const characterTableData = parse(characterTableResult) as {
     [key: string]: {
@@ -34,7 +34,7 @@ async function getAllCharacters(): Promise<CharacterType[]> {
   // 获取本地化文件
   const i18nResult = await retryFetch(
     `https://data.akedata.wiki/public/${latestGameVersion}/${latestHotfixVersion}/TableCfg/I18nTextTable_CN.json`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     [key: string]: string;
   };

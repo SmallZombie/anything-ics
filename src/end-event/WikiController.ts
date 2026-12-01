@@ -6,7 +6,7 @@ async function getAllEvents(): Promise<EventType[]> {
   // 获取最新版本
   const versionResult = await retryFetch(
     `https://data.akedata.wiki/manifest.json?t=${new Date().getTime()}`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     latest: string;
   };
@@ -16,7 +16,7 @@ async function getAllEvents(): Promise<EventType[]> {
   // 获取活动表
   const eventTableResult = await retryFetch(
     `https://data.akedata.wiki/public/${latestGameVersion}/${latestHotfixVersion}/TableCfg/ActivityTable.json`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.text());
   const eventTableData = parse(eventTableResult) as {
     [id: string]: {
@@ -34,7 +34,7 @@ async function getAllEvents(): Promise<EventType[]> {
   // 获取标签（分类）表
   const eventTagTableResult = await retryFetch(
     `https://data.akedata.wiki/public/${latestGameVersion}/${latestHotfixVersion}/TableCfg/ActivityTagTable.json`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then(async (res) => await res.text());
   const eventTagTable = parse(eventTagTableResult) as {
     [id: string]: {
@@ -47,7 +47,7 @@ async function getAllEvents(): Promise<EventType[]> {
   // 获取时间表
   const timeTableResult = await retryFetch(
     `https://data.akedata.wiki/public/${latestGameVersion}/${latestHotfixVersion}/TableCfg/TimeRangeTable.json`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     [id: string]: {
       timeRangeList: [
@@ -63,7 +63,7 @@ async function getAllEvents(): Promise<EventType[]> {
   // 获取本地化文件
   const i18nResult = await retryFetch(
     `https://data.akedata.wiki/public/${latestGameVersion}/${latestHotfixVersion}/TableCfg/I18nTextTable_CN.json`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     [key: string]: string;
   };

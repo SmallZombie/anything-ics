@@ -8,7 +8,7 @@ import { retryFetch } from '../BaseUtil.ts';
 async function getAllCharacters(): Promise<CharacterType[]> {
   const result = await retryFetch(
     'https://api-takumi-static.mihoyo.com/common/blackboard/ys_obc/v1/home/content/list?app_sn=ys_obc&channel_id=189',
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     data: {
       list: {
@@ -51,7 +51,7 @@ async function getCharacterDetail(charactersID: number): Promise<CharacterDetail
 
   const res = await retryFetch(
     'https://api-takumi-static.mihoyo.com/hoyowiki/genshin/wapi/entry_page?entry_page_id=' + charactersID,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     data: {
       page: {

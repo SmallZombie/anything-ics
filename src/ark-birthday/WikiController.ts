@@ -35,7 +35,7 @@ async function getAllCharacters(): Promise<CharacterType[]> {
 async function fetchCharacterObtainInfo(limit: number, offset: number) {
   const query = await retryFetch(
     `https://prts.wiki/api.php?action=cargoquery&format=json&limit=${limit}&offset=${offset}&tables=char_obtain,chara&fields=chara.cn,char_obtain.cnOnlineTime&where=chara.tag NOT LIKE '支援机械%' AND chara._pageName NOT LIKE '%(%)'&join_on=char_obtain._pageName=chara._pageName`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     cargoquery: {
       title: {
@@ -50,7 +50,7 @@ async function fetchCharacterObtainInfo(limit: number, offset: number) {
 async function fetchCharacterExtraInfo(limit: number, offset: number) {
   const query = await retryFetch(
     `https://prts.wiki/api.php?action=cargoquery&limit=${limit}&offset=${offset}&format=json&tables=chara_extra_info,chara&fields=chara.cn,chara_extra_info.dateOfBirth&where=chara.tag NOT LIKE '支援机械%' AND chara._pageName NOT LIKE '%(%)'&join_on=chara_extra_info._pageName=chara._pageName`,
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as {
     cargoquery: {
       title: {

@@ -476,6 +476,7 @@ const defaultHttpRetryWithBackoffOption: RetryWithBackoffOptions = {
  * Fetch with automatic retry-and-backoff on transient failures.
  *
  * Wraps {@link retryCall} around the standard `fetch` with default retry options.
+ * Note that the `init.signal` is overwritten to a function that returns AbortSignal.
  * Use this instead of `fetch` for any network call where a transient failure
  * is acceptable to retry.
  *
@@ -486,8 +487,11 @@ const defaultHttpRetryWithBackoffOption: RetryWithBackoffOptions = {
  * @see retryCall for the retry policy
  * @see {@link defaultHttpRetryWithBackoffOption} for the default retry options
  */
-function retryFetch(input: string | URL | Request, init?: RequestInit): Promise<Response> {
-  return retryCall(() => fetch(input, init));
+function retryFetch(
+  input: string | URL | Request,
+  init?: Omit<RequestInit, 'signal'> & { signal?: () => AbortSignal },
+): Promise<Response> {
+  return retryCall(() => fetch(input, { ...init, signal: init?.signal?.() }));
 }
 
 /**
@@ -566,8 +570,10 @@ export class RetryableHttpError extends Error {
 }
 
 function isRetryableNetworkError(err: unknown): err is TypeError {
-  if (err instanceof DOMException && err.name === 'AbortError' || 'TimeoutError') {
-    return true; // retryable — timeout is transient
+  if (err instanceof DOMException) {
+    return err.name === 'AbortError' || // By AbortController.abort
+      err.name === 'TimeoutError' // By AbortSignal.timeout
+    ;
   }
 
   if (!(err instanceof TypeError)) return false;

@@ -10,7 +10,7 @@ export async function getAllEvents(): Promise<EventType[]> {
   // 没办法了先用b站吧，直到有更好的替代，我还是希望能保留旧的活动即便已经结束了
   const resp = await retryFetch(
     'https://wiki.biligame.com/wutheringwaves/index.php?title=首页/活动日历&action=raw',
-    { signal: AbortSignal.timeout(30_000) },
+    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.text());
 
   const lines = resp.split('\n');
