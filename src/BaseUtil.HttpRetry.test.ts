@@ -2,7 +2,7 @@ import { assertEquals } from '@std/assert';
 import { defaultHttpRetryWithBackoffOption, RetryableHttpError, retryCall, timeout } from './BaseUtil.ts';
 import { assertInstanceOf } from '@std/assert/instance-of';
 
-const noDealyRetryOption = { ...defaultHttpRetryWithBackoffOption, maxRetryAttempt: 3 };
+const noDealyRetryOption = { ...defaultHttpRetryWithBackoffOption, baseDelayMs: 3, maxRetryAttempt: 3 };
 const testMaxRetryAttempt = noDealyRetryOption.maxRetryAttempt;
 
 Deno.test('retryCall - retries exactly maxRetryAttempt times then throws HttpError', async () => {
