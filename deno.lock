@@ -1,6 +1,7 @@
 {
   "version": "5",
   "specifiers": {
+    "jsr:@deno-library/crc32@^1.0.2": "1.0.2",
     "jsr:@std/assert@^1.0.19": "1.0.19",
     "jsr:@std/fs@^1.0.9": "1.0.19",
     "jsr:@std/internal@^1.0.12": "1.0.14",
@@ -10,6 +11,9 @@
     "npm:lossless-json@^4.3.1": "4.3.1"
   },
   "jsr": {
+    "@deno-library/crc32@1.0.2": {
+      "integrity": "d2061bfee30c87c97f285dfca0fdc4458e632dc072a33ecfc73ca5177a5a39a0"
+    },
     "@std/assert@1.0.19": {
       "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
       "dependencies": [

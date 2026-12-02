@@ -171,17 +171,6 @@ DESCRIPTION:https://www.bilibili.com/opus/984303820172427280\n\n网页活
  动,角色
 END:VEVENT
 BEGIN:VEVENT
-UID:gi-event-0fb9136f
-DTSTAMP:20250905T201015Z
-DTSTART;TZID=Asia/Shanghai:20210928T080000
-DTEND;TZID=Asia/Shanghai:20211013T075900
-SUMMARY:「铭记之旅」
-DESCRIPTION:在提瓦特大陆度过的时光，似乎总是流逝得飞快
- ；365个日夜转瞬即逝，专属你的周年剧场缓缓拉开帷幕
- …\n\nhttps://t.bilibili.com/575359866288325363?tab=2\n\n网页活动,周
- 年
-END:VEVENT
-BEGIN:VEVENT
 UID:gi-event-103027f7
 DTSTAMP:20250905T201015Z
 DTSTART;TZID=Asia/Shanghai:20250124T180000
@@ -4867,16 +4856,6 @@ SUMMARY:「绮星盛会」
 DESCRIPTION:'"`UNIQ--tabber-00000000-QINU`"'\n\n网页活动
 END:VEVENT
 BEGIN:VEVENT
-UID:gi-event-60583f0d
-DTSTAMP:20260925T035415Z
-DTSTART;TZID=Asia/Shanghai:20260924T180000
-DTEND;TZID=Asia/Shanghai:20261012T115900
-SUMMARY:「银翎溯月，玄鸟结璘」
-DESCRIPTION:应友人信件的邀请，你和派蒙回到了沉玉谷。在
- 遗珑埠，盛大的节庆已然拉开帷幕…\n\nhttps://www.bilibili.c
- om/opus/1250743097791348737\n\n版本活动,武器获取
-END:VEVENT
-BEGIN:VEVENT
 UID:gi-event-b376ac98
 DTSTAMP:20260924T033426Z
 DTSTART;TZID=Asia/Shanghai:20260923T180000
@@ -5014,5 +4993,23 @@ DESCRIPTION:热衷于钻研摄制技巧的叶斯菲莉向你和派蒙提出
  了合作的邀请，希望你们协助她，为至冬带来振奋人心
  的影像力量…\n\nhttps://wiki.biligame.com/ys/%E3%80%8C%E5%8E%89%E5%B
  D%B1%E5%AE%9A%E6%A0%BC%E5%BD%95%E3%80%8D\n\n常规活动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-2e6d6e33
+DTSTAMP:20261202T214042Z
+DTSTART;TZID=Asia/Shanghai:20261127T200000
+DTEND;TZID=Asia/Shanghai:20261208T115900
+SUMMARY:「奇域拾光季」
+DESCRIPTION:https://www.bilibili.com/opus/1275234203899789346\n\n网页活
+ 动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-de992bbd
+DTSTAMP:20261202T214042Z
+DTSTART;TZID=Asia/Shanghai:20261130T180000
+DTEND;TZID=Asia/Shanghai:20261214T115900
+SUMMARY:「游赏耀星·漫兴」
+DESCRIPTION:参与获得缤纷惊喜礼盒代币「奇丽凝晶」\n\nhttps
+ ://www.bilibili.com/opus/1275976374244343814\n\n特殊活动,千星奇域
 END:VEVENT
 END:VCALENDAR

@@ -435,26 +435,6 @@ DESCRIPTION:https://www.bilibili.com/opus/984303820172427280\n\n网页活
  动,角色
 END:VEVENT
 BEGIN:VEVENT
-UID:gi-event-arc-0fb9136f-start
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20210928
-SUMMARY:[开始] 「铭记之旅」
-DESCRIPTION:在提瓦特大陆度过的时光，似乎总是流逝得飞快
- ；365个日夜转瞬即逝，专属你的周年剧场缓缓拉开帷幕
- …\n\nhttps://t.bilibili.com/575359866288325363?tab=2\n\n网页活动,周
- 年
-END:VEVENT
-BEGIN:VEVENT
-UID:gi-event-arc-0fb9136f-end
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20211013
-SUMMARY:[结束] 「铭记之旅」
-DESCRIPTION:在提瓦特大陆度过的时光，似乎总是流逝得飞快
- ；365个日夜转瞬即逝，专属你的周年剧场缓缓拉开帷幕
- …\n\nhttps://t.bilibili.com/575359866288325363?tab=2\n\n网页活动,周
- 年
-END:VEVENT
-BEGIN:VEVENT
 UID:gi-event-arc-103027f7-start
 DTSTAMP:20260930T163657Z
 DTSTART;VALUE=DATE:20250124
@@ -3205,24 +3185,6 @@ DESCRIPTION:https://wiki.biligame.com/ys/%E3%80%8C%E4%B8%83%E5%9C%A3%E5%8F%
  AC%E5%94%A4%E3%80%8D%E9%93%B8%E5%A2%83%E7%A0%94%E7%82%BC%EF%BC%9A%E6%97%A0
  %E9%87%8F%E7%96%BE%E6%88%98%C2%B7%E7%AC%AC%E4%B8%83%E6%9C%9F\n\n特殊活
  动,七圣召唤
-END:VEVENT
-BEGIN:VEVENT
-UID:gi-event-arc-60583f0d-start
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20260924
-SUMMARY:[开始] 「银翎溯月，玄鸟结璘」
-DESCRIPTION:应友人信件的邀请，你和派蒙回到了沉玉谷。在
- 遗珑埠，盛大的节庆已然拉开帷幕…\n\nhttps://www.bilibili.c
- om/opus/1250743097791348737\n\n版本活动,武器获取
-END:VEVENT
-BEGIN:VEVENT
-UID:gi-event-arc-60583f0d-end
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20261012
-SUMMARY:[结束] 「银翎溯月，玄鸟结璘」
-DESCRIPTION:应友人信件的邀请，你和派蒙回到了沉玉谷。在
- 遗珑埠，盛大的节庆已然拉开帷幕…\n\nhttps://www.bilibili.c
- om/opus/1250743097791348737\n\n版本活动,武器获取
 END:VEVENT
 BEGIN:VEVENT
 UID:gi-event-arc-607d8e89-start
@@ -9059,5 +9021,37 @@ DESCRIPTION:热衷于钻研摄制技巧的叶斯菲莉向你和派蒙提出
  了合作的邀请，希望你们协助她，为至冬带来振奋人心
  的影像力量…\n\nhttps://wiki.biligame.com/ys/%E3%80%8C%E5%8E%89%E5%B
  D%B1%E5%AE%9A%E6%A0%BC%E5%BD%95%E3%80%8D\n\n常规活动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-2e6d6e33-start
+DTSTAMP:20261202T214230Z
+DTSTART;VALUE=DATE:20261127
+SUMMARY:[开始] 「奇域拾光季」
+DESCRIPTION:https://www.bilibili.com/opus/1275234203899789346\n\n网页活
+ 动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-2e6d6e33-end
+DTSTAMP:20261202T214230Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:[结束] 「奇域拾光季」
+DESCRIPTION:https://www.bilibili.com/opus/1275234203899789346\n\n网页活
+ 动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-de992bbd-start
+DTSTAMP:20261202T214230Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:[开始] 「游赏耀星·漫兴」
+DESCRIPTION:参与获得缤纷惊喜礼盒代币「奇丽凝晶」\n\nhttps
+ ://www.bilibili.com/opus/1275976374244343814\n\n特殊活动,千星奇域
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-de992bbd-end
+DTSTAMP:20261202T214230Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:[结束] 「游赏耀星·漫兴」
+DESCRIPTION:参与获得缤纷惊喜礼盒代币「奇丽凝晶」\n\nhttps
+ ://www.bilibili.com/opus/1275976374244343814\n\n特殊活动,千星奇域
 END:VEVENT
 END:VCALENDAR
