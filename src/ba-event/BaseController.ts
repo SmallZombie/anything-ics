@@ -181,9 +181,10 @@ async function getAllRaidSeasons(server: ServerEnum): Promise<EventType[]> {
   const _server = server === ServerEnum.GL ? 'en' : server;
   const seasonIndex = _getSeasonIndexByServer(server);
 
-  const seasonData = await fetch(`https://schaledb.com/data/${_server}/raids.min.json`).then((res) =>
-    res.json()
-  ) as SeasonData;
+  const seasonData = await retryFetch(
+    `https://schaledb.com/data/${_server}/raids.min.json`,
+    { signal: () => AbortSignal.timeout(30_000) },
+  ).then((res) => res.json()) as SeasonData;
 
   const result: EventType[] = [];
   for (const i of seasonData.RaidSeasons[seasonIndex].Seasons) {
