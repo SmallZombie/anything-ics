@@ -34,7 +34,7 @@ Deno.test('retryCall - stops retrying on first success', async () => {
   let calls = 0;
   const fn = async () => {
     calls++;
-    if (calls > lastErrIndex) {
+    if (calls >= lastErrIndex)
       return new Response('ok', { status: 200 });
     }
     return new Response('retry', { status: 502 });
