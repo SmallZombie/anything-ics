@@ -1,6 +1,6 @@
 import { EventType } from './type/EventType.ts';
 import { ServerEnum } from './enum/ServerEnum.ts';
-import { retryWithBackoff } from '../BaseUtil.ts';
+import { retryFetch } from '../BaseUtil.ts';
 
 type EventData = {
   Events: {
@@ -70,12 +70,14 @@ async function getAllEvents(server: ServerEnum): Promise<EventType[]> {
   const _server = server === ServerEnum.GL ? 'en' : server;
 
   // 感谢伟大的 SchaleDB!
-  const eventData = await retryWithBackoff(() => {
-    return fetch(`https://schaledb.com/data/${_server}/events.min.json`);
-  }).then((res) => res.json() as Promise<EventData>);
-  const localizationData = await retryWithBackoff(() => {
-    return fetch(`https://schaledb.com/data/${_server}/localization.min.json`);
-  }).then((res) => res.json()) as LocalizationData;
+  const eventData = await retryFetch(
+    `https://schaledb.com/data/${_server}/events.min.json`,
+    { signal: () => AbortSignal.timeout(30_000) },
+  ).then((res) => res.json()) as EventData;
+  const localizationData = await retryFetch(
+    `https://schaledb.com/data/${_server}/localization.min.json`,
+    { signal: () => AbortSignal.timeout(30_000) },
+  ).then((res) => res.json()) as LocalizationData;
 
   const processor = _getProcessor(server);
   return processor(eventData, localizationData);
@@ -179,9 +181,10 @@ async function getAllRaidSeasons(server: ServerEnum): Promise<EventType[]> {
   const _server = server === ServerEnum.GL ? 'en' : server;
   const seasonIndex = _getSeasonIndexByServer(server);
 
-  const seasonData = await fetch(`https://schaledb.com/data/${_server}/raids.min.json`).then((res) =>
-    res.json()
-  ) as SeasonData;
+  const seasonData = await retryFetch(
+    `https://schaledb.com/data/${_server}/raids.min.json`,
+    { signal: () => AbortSignal.timeout(30_000) },
+  ).then((res) => res.json()) as SeasonData;
 
   const result: EventType[] = [];
   for (const i of seasonData.RaidSeasons[seasonIndex].Seasons) {
