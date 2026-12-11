@@ -904,16 +904,6 @@ DESCRIPTION:在稻妻的枫丹机械玩具商造出了一个只要置入素
  常规活动,探索
 END:VEVENT
 BEGIN:VEVENT
-UID:gi-event-3dbf8a72
-DTSTAMP:20250905T201015Z
-DTSTART;TZID=Asia/Shanghai:20221022T200000
-DTEND;TZID=Asia/Shanghai:20221030T075900
-SUMMARY:「郁林寻音」
-DESCRIPTION:笔尖在纸页上划过记录异域的旅途拨开层迭的密
- 叶聆听郁林深处的歌谣\n\nhttps://t.bilibili.com/71972005236493525
- 7\n\n网页活动,OST
-END:VEVENT
-BEGIN:VEVENT
 UID:gi-event-3f43770a
 DTSTAMP:20250905T201015Z
 DTSTART;TZID=Asia/Shanghai:20241120T180000
@@ -5011,5 +5001,17 @@ DTEND;TZID=Asia/Shanghai:20261214T115900
 SUMMARY:「游赏耀星·漫兴」
 DESCRIPTION:参与获得缤纷惊喜礼盒代币「奇丽凝晶」\n\nhttps
  ://www.bilibili.com/opus/1275976374244343814\n\n特殊活动,千星奇域
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-115bad6a
+DTSTAMP:20261211T155851Z
+DTSTART;TZID=Asia/Shanghai:20261207T120000
+DTEND;TZID=Asia/Shanghai:20261214T115900
+SUMMARY:「地脉移涌」第二十二期
+DESCRIPTION:近期在地脉中，流通着格外可观的经验与黄金…
+ 借由「原粹树脂」的力量，让藏金之花与启示之花盛放
+ ，让闪耀的摩拉与故人的经验具现在大地上吧。\n\nhttps:/
+ /wiki.biligame.com/ys/%E3%80%8C%E5%9C%B0%E8%84%89%E7%A7%BB%E6%B6%8C%E3%80%
+ 8D%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%8C%E6%9C%9F\n\n特殊活动,材料
 END:VEVENT
 END:VCALENDAR
