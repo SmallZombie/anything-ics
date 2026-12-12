@@ -4868,4 +4868,20 @@ SUMMARY:[结束] 星星不愿入睡
 DESCRIPTION:官网链接：https://ak.hypergryph.com/news/4913.html
 CATEGORIES:支线故事
 END:VEVENT
+BEGIN:VEVENT
+UID:ark-event-arc-2a541c18-start
+DTSTAMP:20261212T160657Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:[开始] 未许之地2026
+DESCRIPTION:官网链接：https://ak.hypergryph.com/news/4912.html
+CATEGORIES:支线故事,复刻活动
+END:VEVENT
+BEGIN:VEVENT
+UID:ark-event-arc-2a541c18-end
+DTSTAMP:20261212T160657Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:[结束] 未许之地2026
+DESCRIPTION:官网链接：https://ak.hypergryph.com/news/4912.html
+CATEGORIES:支线故事,复刻活动
+END:VEVENT
 END:VCALENDAR
