@@ -1150,5 +1150,11 @@
         "name": "Total Assault Season 88: Hieronymus",
         "start": "2026-11-17T02:00:00.000Z",
         "end": "2026-11-23T19:00:00.000Z"
+    },
+    {
+        "id": "s91",
+        "name": "Total Assault Season 89: Perorodzilla",
+        "start": "2026-12-15T02:00:00.000Z",
+        "end": "2026-12-21T19:00:00.000Z"
     }
 ]
