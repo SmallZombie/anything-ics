@@ -256,6 +256,14 @@
         }
     },
     {
+        "id": "chr_0039_mimino",
+        "name": "米米诺",
+        "birthday": {
+            "month": 3,
+            "day": 29
+        }
+    },
+    {
         "id": "chr_0040_sweetpie",
         "name": "小刻",
         "birthday": {

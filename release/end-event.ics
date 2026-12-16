@@ -1088,4 +1088,23 @@ DESCRIPTION:伙伴们的礼盒将通过传送带运输。请对这些礼盒
  分门别类，将它们送到对应的干员手中吧！
 CATEGORIES:趣味活动
 END:VEVENT
+BEGIN:VEVENT
+UID:end-event-activity_cardgame_v1d7
+DTSTAMP:20261216T154133Z
+DTSTART;TZID=Asia/Shanghai:20261216T120000
+DTEND;TZID=Asia/Shanghai:20270107T060000
+SUMMARY:“幸运萝卜”的妙趣游乐
+DESCRIPTION:当我们的“幸运萝卜”走南闯北后，塞什卡的巫
+ 术玩具、菈梵朵玛的奇妙竞技……这些好东西都被这位
+ 负责任的干员揉成了一个团，就等您来玩啦！
+CATEGORIES:趣味活动
+END:VEVENT
+BEGIN:VEVENT
+UID:end-event-activity_character_gift_mimino
+DTSTAMP:20261216T154133Z
+DTSTART;TZID=Asia/Shanghai:20261216T120000
+DTEND;TZID=Asia/Shanghai:20270107T060000
+SUMMARY:行军者的报到
+CATEGORIES:馈赠活动
+END:VEVENT
 END:VCALENDAR
