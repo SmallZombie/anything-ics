@@ -345,22 +345,6 @@ DESCRIPTION:狂猎消隐，混乱宁息，苍林之穗的枝叶在悄然间
  275032965611525\n\n剧情活动
 END:VEVENT
 BEGIN:VEVENT
-UID:gi-event-arc-0d167b0d-start
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20240801
-SUMMARY:[开始] 「选香入门」
-DESCRIPTION:https://www.bilibili.com/opus/960554283129896985\n\n网页活
- 动,角色
-END:VEVENT
-BEGIN:VEVENT
-UID:gi-event-arc-0d167b0d-end
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20240808
-SUMMARY:[结束] 「选香入门」
-DESCRIPTION:https://www.bilibili.com/opus/960554283129896985\n\n网页活
- 动,角色
-END:VEVENT
-BEGIN:VEVENT
 UID:gi-event-arc-0db3ad65-start
 DTSTAMP:20260930T163657Z
 DTSTART;VALUE=DATE:20250122
@@ -963,22 +947,6 @@ SUMMARY:[结束] 「明霄共赏」海灯节答谢
 DESCRIPTION:活动期间，登录游戏即可领取脆弱树脂、纠缠之
  缘等奖励！每封邮件可领取时间持续至1.3版本结束。\n\nh
  ttps://bbs.mihoyo.com/ys/article/4005695\n\n额外活动,邮件
-END:VEVENT
-BEGIN:VEVENT
-UID:gi-event-arc-213b7763-start
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20250928
-SUMMARY:[开始] 「追迹寻心」
-DESCRIPTION:足迹所至，写下你心中的答案。\n\nhttps://t.bilibil
- i.com/1117529496680923154\n\n网页活动,周年
-END:VEVENT
-BEGIN:VEVENT
-UID:gi-event-arc-213b7763-end
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20251013
-SUMMARY:[结束] 「追迹寻心」
-DESCRIPTION:足迹所至，写下你心中的答案。\n\nhttps://t.bilibil
- i.com/1117529496680923154\n\n网页活动,周年
 END:VEVENT
 BEGIN:VEVENT
 UID:gi-event-arc-214d41b2-start
@@ -8545,24 +8513,6 @@ DESCRIPTION:来陪瓦雷莎一起度过宁静的一日吧，就从三万步
  n网页活动,角色
 END:VEVENT
 BEGIN:VEVENT
-UID:gi-event-arc-f9dac1c2-start
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20260506
-SUMMARY:[开始] 「速摄快镜」
-DESCRIPTION:某日，在露景泉附近，你与派蒙隐约听到了一阵
- 激烈的争吵声…\n\nhttps://www.bilibili.com/opus/1198419572823162887
- \n\n常规活动
-END:VEVENT
-BEGIN:VEVENT
-UID:gi-event-arc-f9dac1c2-end
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20260518
-SUMMARY:[结束] 「速摄快镜」
-DESCRIPTION:某日，在露景泉附近，你与派蒙隐约听到了一阵
- 激烈的争吵声…\n\nhttps://www.bilibili.com/opus/1198419572823162887
- \n\n常规活动
-END:VEVENT
-BEGIN:VEVENT
 UID:gi-event-arc-fc08792f-start
 DTSTAMP:20260930T163657Z
 DTSTART;VALUE=DATE:20251221
@@ -9057,5 +9007,57 @@ DESCRIPTION:近期在地脉中，流通着格外可观的经验与黄金…
  ，让闪耀的摩拉与故人的经验具现在大地上吧。\n\nhttps:/
  /wiki.biligame.com/ys/%E3%80%8C%E5%9C%B0%E8%84%89%E7%A7%BB%E6%B6%8C%E3%80%
  8D%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%8C%E6%9C%9F\n\n特殊活动,材料
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-addcf086-start
+DTSTAMP:20261219T042740Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:[开始] 「她所眷爱的世界」
+DESCRIPTION:https://www.bilibili.com/opus/1281543167278055449\n\n剧情活
+ 动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-addcf086-end
+DTSTAMP:20261219T042740Z
+DTSTART;VALUE=DATE:20270126
+SUMMARY:[结束] 「她所眷爱的世界」
+DESCRIPTION:https://www.bilibili.com/opus/1281543167278055449\n\n剧情活
+ 动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-c517918e-start
+DTSTAMP:20261219T042740Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:[开始] 「绮衣珍赏·英飒」
+DESCRIPTION:https://t.bilibili.com/1281975584599048196\n\n特殊活动,千
+ 星奇域
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-c517918e-end
+DTSTAMP:20261219T042740Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:[结束] 「绮衣珍赏·英飒」
+DESCRIPTION:https://t.bilibili.com/1281975584599048196\n\n特殊活动,千
+ 星奇域
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-fc0985d4-start
+DTSTAMP:20261219T042740Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:[开始] 「详寻殊异之理」
+DESCRIPTION:重返枫丹时，你们遇见了两位映影行业的老朋友
+ ，她们正在研究某种实用性极佳的「图形对抗」逻辑…\n
+ \nhttps://wiki.biligame.com/ys/%E3%80%8C%E8%AF%A6%E5%AF%BB%E6%AE%8A%E5%BC%
+ 82%E4%B9%8B%E7%90%86%E3%80%8D\n\n常规活动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-fc0985d4-end
+DTSTAMP:20261219T042740Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:[结束] 「详寻殊异之理」
+DESCRIPTION:重返枫丹时，你们遇见了两位映影行业的老朋友
+ ，她们正在研究某种实用性极佳的「图形对抗」逻辑…\n
+ \nhttps://wiki.biligame.com/ys/%E3%80%8C%E8%AF%A6%E5%AF%BB%E6%AE%8A%E5%BC%
+ 82%E4%B9%8B%E7%90%86%E3%80%8D\n\n常规活动
 END:VEVENT
 END:VCALENDAR
