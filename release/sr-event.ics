@@ -2455,4 +2455,15 @@ DESCRIPTION:https://wiki.biligame.com/sr/%E3%80%8C%E5%BC%82%E5%99%A8%E7%9B%
  88%E7%95%8C%E3%80%8D%E7%AC%AC%E5%8D%81%E4%B8%89%E6%9C%9F\n\n特殊活动,
  侵蚀隧洞,遗器
 END:VEVENT
+BEGIN:VEVENT
+UID:sr-event-53db2f57
+DTSTAMP:20261222T065417Z
+DTSTART;TZID=Asia/Shanghai:20261223T100000
+DTEND;TZID=Asia/Shanghai:20270201T055900
+SUMMARY:「列车贪吃派对（测试版）」
+DESCRIPTION:又是一个闲来无事的午后，你和朋友们聚在星穹
+ 列车上分享蛋糕。大家在聚会上一拍即合，决定来一局
+ 紧张刺激的「贪吃派对」！\n\nhttps://m.miyoushe.com/sr?channel=
+ oppo/#/article/80431263\n\n额外活动,网页活动,装饰获取,AI互动
+END:VEVENT
 END:VCALENDAR
