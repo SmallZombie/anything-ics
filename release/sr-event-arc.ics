@@ -1356,8 +1356,8 @@ DESCRIPTION:https://wiki.biligame.com/sr/%E3%80%8C%E5%BA%86%E5%85%B8%E7%A5%
 END:VEVENT
 BEGIN:VEVENT
 UID:sr-event-arc-4e5671c7-start
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20251115
+DTSTAMP:20261223T051855Z
+DTSTART;VALUE=DATE:20251105
 SUMMARY:[开始] 「重返群星之旅」第九期
 DESCRIPTION:「重返群星之旅」回归网页活动上线，参与最高
  可得480星琼等好礼！\n\nhttps://www.miyoushe.com/sr/article/7030536
@@ -4254,21 +4254,21 @@ DESCRIPTION:星际和平娱乐倾力打造的大型影视真人秀《星际
 END:VEVENT
 BEGIN:VEVENT
 UID:sr-event-arc-eb1f72f7-start
-DTSTAMP:20261105T055214Z
+DTSTAMP:20261223T051855Z
 DTSTART;VALUE=DATE:20261111
 SUMMARY:[开始] 「开场好礼先抱走」
 DESCRIPTION:好戏开场！阿哈带来了一大批好礼，真有面子！
  \n\nhttps://www.miyoushe.com/sr/article/79216272\n\n额外活动,登录,
- 角色获取,装饰获取
+ 角色获取,装饰获取,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:sr-event-arc-eb1f72f7-end
-DTSTAMP:20261105T055214Z
+DTSTAMP:20261223T051855Z
 DTSTART;VALUE=DATE:20261223
 SUMMARY:[结束] 「开场好礼先抱走」
 DESCRIPTION:好戏开场！阿哈带来了一大批好礼，真有面子！
  \n\nhttps://www.miyoushe.com/sr/article/79216272\n\n额外活动,登录,
- 角色获取,装饰获取
+ 角色获取,装饰获取,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:sr-event-arc-98b59b37-start
@@ -4451,5 +4451,27 @@ DESCRIPTION:又是一个闲来无事的午后，你和朋友们聚在星穹
  列车上分享蛋糕。大家在聚会上一拍即合，决定来一局
  紧张刺激的「贪吃派对」！\n\nhttps://m.miyoushe.com/sr?channel=
  oppo/#/article/80431263\n\n额外活动,网页活动,装饰获取,AI互动
+END:VEVENT
+BEGIN:VEVENT
+UID:sr-event-arc-3f541a33-start
+DTSTAMP:20261223T051855Z
+DTSTART;VALUE=DATE:20261223
+SUMMARY:[开始] 「二相乐园游梦记」
+DESCRIPTION:一场本该悠闲的度假，邂逅一次始料未及的危机
+ ：尘灵席卷乐园，异乡的旅客和她们的「嗯呢」同伴误
+ 入失控的舞台，一场跨界合奏曲也即将奏响……\n\nhttps:/
+ /www.miyoushe.com/sr/article/80450324\n\n常驻活动,联动活动,角色
+ 获取,装饰获取,登录
+END:VEVENT
+BEGIN:VEVENT
+UID:sr-event-arc-3f541a33-end
+DTSTAMP:20261223T051855Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:[结束] 「二相乐园游梦记」
+DESCRIPTION:一场本该悠闲的度假，邂逅一次始料未及的危机
+ ：尘灵席卷乐园，异乡的旅客和她们的「嗯呢」同伴误
+ 入失控的舞台，一场跨界合奏曲也即将奏响……\n\nhttps:/
+ /www.miyoushe.com/sr/article/80450324\n\n常驻活动,联动活动,角色
+ 获取,装饰获取,登录
 END:VEVENT
 END:VCALENDAR

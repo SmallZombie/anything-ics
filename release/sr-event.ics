@@ -2076,8 +2076,8 @@ DESCRIPTION:「重返群星之旅」回归网页活动上线，参与最高
 END:VEVENT
 BEGIN:VEVENT
 UID:sr-event-4e5671c7
-DTSTAMP:20260429T014922Z
-DTSTART;TZID=Asia/Shanghai:20251115T100000
+DTSTAMP:20261223T051709Z
+DTSTART;TZID=Asia/Shanghai:20251105T100000
 DTEND;TZID=Asia/Shanghai:20251216T150000
 SUMMARY:「重返群星之旅」第九期
 DESCRIPTION:「重返群星之旅」回归网页活动上线，参与最高
@@ -2358,13 +2358,13 @@ DESCRIPTION:星际和平娱乐倾力打造的大型影视真人秀《星际
 END:VEVENT
 BEGIN:VEVENT
 UID:sr-event-eb1f72f7
-DTSTAMP:20261105T054636Z
+DTSTAMP:20261223T051709Z
 DTSTART;TZID=Asia/Shanghai:20261111T100000
 DTEND;TZID=Asia/Shanghai:20261223T055900
 SUMMARY:「开场好礼先抱走」
 DESCRIPTION:好戏开场！阿哈带来了一大批好礼，真有面子！
  \n\nhttps://www.miyoushe.com/sr/article/79216272\n\n额外活动,登录,
- 角色获取,装饰获取
+ 角色获取,装饰获取,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:sr-event-98b59b37
@@ -2465,5 +2465,17 @@ DESCRIPTION:又是一个闲来无事的午后，你和朋友们聚在星穹
  列车上分享蛋糕。大家在聚会上一拍即合，决定来一局
  紧张刺激的「贪吃派对」！\n\nhttps://m.miyoushe.com/sr?channel=
  oppo/#/article/80431263\n\n额外活动,网页活动,装饰获取,AI互动
+END:VEVENT
+BEGIN:VEVENT
+UID:sr-event-3f541a33
+DTSTAMP:20261223T051709Z
+DTSTART;TZID=Asia/Shanghai:20261223T100000
+DTEND;TZID=Asia/Shanghai:20270201T035900
+SUMMARY:「二相乐园游梦记」
+DESCRIPTION:一场本该悠闲的度假，邂逅一次始料未及的危机
+ ：尘灵席卷乐园，异乡的旅客和她们的「嗯呢」同伴误
+ 入失控的舞台，一场跨界合奏曲也即将奏响……\n\nhttps:/
+ /www.miyoushe.com/sr/article/80450324\n\n常驻活动,联动活动,角色
+ 获取,装饰获取,登录
 END:VEVENT
 END:VCALENDAR
