@@ -4565,26 +4565,6 @@ DESCRIPTION:稻妻的花匠咲耶为了推广自己的「咲耶花屋」，
  ticle/11816770\n\n常规活动,种植
 END:VEVENT
 BEGIN:VEVENT
-UID:gi-event-arc-8bfe3b66-start
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20220804
-SUMMARY:[开始] 「追想练行」
-DESCRIPTION:多种冒险历练交织而成的幻境悄然出现在了金苹
- 果群岛的某地。迎接幻境中的挑战，将冒险所需的技巧
- 锤炼至极点吧！\n\nhttps://t.bilibili.com/689663170976940057\n\n常
- 规活动,联机挑战
-END:VEVENT
-BEGIN:VEVENT
-UID:gi-event-arc-8bfe3b66-end
-DTSTAMP:20260930T163657Z
-DTSTART;VALUE=DATE:20220815
-SUMMARY:[结束] 「追想练行」
-DESCRIPTION:多种冒险历练交织而成的幻境悄然出现在了金苹
- 果群岛的某地。迎接幻境中的挑战，将冒险所需的技巧
- 锤炼至极点吧！\n\nhttps://t.bilibili.com/689663170976940057\n\n常
- 规活动,联机挑战
-END:VEVENT
-BEGIN:VEVENT
 UID:gi-event-arc-8c30ea43-start
 DTSTAMP:20260930T163657Z
 DTSTART;VALUE=DATE:20221125
@@ -9059,5 +9039,21 @@ DESCRIPTION:重返枫丹时，你们遇见了两位映影行业的老朋友
  ，她们正在研究某种实用性极佳的「图形对抗」逻辑…\n
  \nhttps://wiki.biligame.com/ys/%E3%80%8C%E8%AF%A6%E5%AF%BB%E6%AE%8A%E5%BC%
  82%E4%B9%8B%E7%90%86%E3%80%8D\n\n常规活动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-bedbe41a-start
+DTSTAMP:20261230T060713Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:[开始] 「暖冬欢趣乐园游」
+DESCRIPTION:https://t.bilibili.com/1286366759192887305\n\n特殊活动,千
+ 星奇域
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-arc-bedbe41a-end
+DTSTAMP:20261230T060713Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:[结束] 「暖冬欢趣乐园游」
+DESCRIPTION:https://t.bilibili.com/1286366759192887305\n\n特殊活动,千
+ 星奇域
 END:VEVENT
 END:VCALENDAR

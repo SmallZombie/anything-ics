@@ -18,7 +18,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250402T100000
 DTEND;TZID=Asia/Shanghai:20250414T035900
 SUMMARY:「虚界热战风云」
-DESCRIPTION:https://www.bilibili.com/opus/1050363030713401344\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1050363030713401344\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-09ef042d
@@ -26,7 +27,8 @@ DTSTAMP:20250909T002709Z
 DTSTART;TZID=Asia/Shanghai:20250905T100000
 DTEND;TZID=Asia/Shanghai:20251013T035900
 SUMMARY:「小邦布勇任防卫军」
-DESCRIPTION:https://www.bilibili.com/opus/1107967561537945601\n\n常规活动,邦布获取,策略,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1107967561537945601\n\n常规活
+ 动,邦布获取,策略,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-0b9c48d5
@@ -34,7 +36,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240926T100000
 DTEND;TZID=Asia/Shanghai:20241104T035900
 SUMMARY:「『霸主』的欢宴」
-DESCRIPTION:https://www.bilibili.com/opus/980592575440224263\n\n版本活动,常驻活动,代理人获取,剧情,模拟,战斗
+DESCRIPTION:https://www.bilibili.com/opus/980592575440224263\n\n版本活
+ 动,常驻活动,代理人获取,剧情,模拟,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1339be2f
@@ -42,7 +45,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250423T110000
 DTEND;TZID=Asia/Shanghai:20250605T035900
 SUMMARY:「花语未名之言」
-DESCRIPTION:https://www.bilibili.com/opus/1058535923982008327\n\n版本活动,常驻活动,模拟,邦布获取,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1058535923982008327\n\n版本活
+ 动,常驻活动,模拟,邦布获取,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-18d1c916
@@ -50,7 +54,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250704T040000
 DTEND;TZID=Asia/Shanghai:20250709T035900
 SUMMARY:「实战特训-三倍悬赏」
-DESCRIPTION:https://www.bilibili.com/opus/1084879105893072905\n\n特殊活动,周年活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1084879105893072905\n\n特殊活
+ 动,周年活动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1a079719
@@ -58,7 +63,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250402T100000
 DTEND;TZID=Asia/Shanghai:20250422T035900
 SUMMARY:「『嗯呢』从天降」第七期
-DESCRIPTION:https://www.bilibili.com/opus/1050364319157452802\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1050364319157452802\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1d36093f
@@ -66,7 +72,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240925T110000
 DTEND;TZID=Asia/Shanghai:20241105T035900
 SUMMARY:「全新放送」第二期
-DESCRIPTION:https://www.bilibili.com/opus/980592575491604481\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/980592575491604481\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1e3cafbd
@@ -74,7 +81,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240724T100000
 DTEND;TZID=Asia/Shanghai:20240805T035900
 SUMMARY:「注意脚下安全」
-DESCRIPTION:https://t.bilibili.com/956843122389680144?tab=2\n\n常规活动,战斗,解谜,走格子
+DESCRIPTION:https://t.bilibili.com/956843122389680144?tab=2\n\n常规活动
+ ,战斗,解谜,走格子
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-2078d5ed
@@ -82,7 +90,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241106T100000
 DTEND;TZID=Asia/Shanghai:20241216T035900
 SUMMARY:「月痕流光」
-DESCRIPTION:https://www.bilibili.com/opus/996178410485055509\n\n专题放映,剧情,战斗
+DESCRIPTION:https://www.bilibili.com/opus/996178410485055509\n\n专题放
+ 映,剧情,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-22823e61
@@ -90,7 +99,8 @@ DTSTAMP:20250909T002709Z
 DTSTART;TZID=Asia/Shanghai:20250813T100000
 DTEND;TZID=Asia/Shanghai:20250825T035900
 SUMMARY:「乔乔的太空探秘」
-DESCRIPTION:https://www.bilibili.com/opus/1099710916456349719\n\n常规活动,邦布,探索
+DESCRIPTION:https://www.bilibili.com/opus/1099710916456349719\n\n常规活
+ 动,邦布,探索
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-28186072
@@ -98,7 +108,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250722T100000
 DTEND;TZID=Asia/Shanghai:20250811T035900
 SUMMARY:「最靓鱼档传说」
-DESCRIPTION:https://www.bilibili.com/opus/1091918127775612951\n\n常规活动,材料
+DESCRIPTION:https://www.bilibili.com/opus/1091918127775612951\n\n常规活
+ 动,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-2abd5cfb
@@ -106,7 +117,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250122T110000
 DTEND;TZID=Asia/Shanghai:20250311T035900
 SUMMARY:「璀璨序曲」
-DESCRIPTION:https://www.bilibili.com/opus/1024829020598960133\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1024829020598960133\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-2de6ed13
@@ -114,7 +126,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250409T100000
 DTEND;TZID=Asia/Shanghai:20250421T035900
 SUMMARY:「小小骑士大冲锋」
-DESCRIPTION:https://www.bilibili.com/opus/1052954184480980992\n\n常规活动,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1052954184480980992\n\n常规活
+ 动,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-2f0c98c2
@@ -122,7 +135,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241227T100000
 DTEND;TZID=Asia/Shanghai:20250120T035900
 SUMMARY:「直到苍白荒秽之地」
-DESCRIPTION:https://www.bilibili.com/opus/1014732409347768327\n\n常驻活动,版本活动,战斗,音擎获取,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1014732409347768327\n\n常驻活
+ 动,版本活动,战斗,音擎获取,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-2fea6030
@@ -130,7 +144,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241225T040000
 DTEND;TZID=Asia/Shanghai:20241230T035900
 SUMMARY:「数据悬赏-实战模拟」第三期
-DESCRIPTION:https://www.bilibili.com/opus/1013990234691469318\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1013990234691469318\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-3039366e
@@ -138,7 +153,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250507T040000
 DTEND;TZID=Asia/Shanghai:20250512T035900
 SUMMARY:「先遣赏金-定期清剿」第六期
-DESCRIPTION:https://t.bilibili.com/1063344569360318466\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1063344569360318466\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-34b57c26
@@ -146,7 +162,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240715T100000
 DTEND;TZID=Asia/Shanghai:20240805T035900
 SUMMARY:「孩子的交友监督」
-DESCRIPTION:https://t.bilibili.com/953503355590672401?tab=2\n\n版本活动,剧情,战斗,解谜,邦布获取,拍照,走格子,邦布
+DESCRIPTION:https://t.bilibili.com/953503355590672401?tab=2\n\n版本活动
+ ,剧情,战斗,解谜,邦布获取,拍照,走格子,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-34e773e5
@@ -154,7 +171,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250202T100000
 DTEND;TZID=Asia/Shanghai:20250217T035900
 SUMMARY:「咔嚓咔嚓空洞记者」
-DESCRIPTION:https://www.bilibili.com/opus/1028466428433399815\n\n常规活动,战斗,拍照
+DESCRIPTION:https://www.bilibili.com/opus/1028466428433399815\n\n常规活
+ 动,战斗,拍照
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-38a4d42f
@@ -162,7 +180,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240904T100000
 DTEND;TZID=Asia/Shanghai:20240924T035900
 SUMMARY:「『嗯呢』从天降」第二期
-DESCRIPTION:https://www.bilibili.com/opus/972428959356551177?spm_id_from=333.999.0.0\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/972428959356551177?spm_id_from=33
+ 3.999.0.0\n\n额外活动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-3aa9b8f0
@@ -170,7 +189,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250207T040000
 DTEND;TZID=Asia/Shanghai:20250212T035900
 SUMMARY:「先遣赏金-定期清剿」第四期
-DESCRIPTION:https://t.bilibili.com/1030317988843094034\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1030317988843094034\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-3f954a09
@@ -178,7 +198,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250716T110000
 DTEND;TZID=Asia/Shanghai:20250903T035900
 SUMMARY:「全新放送」第七期
-DESCRIPTION:https://www.bilibili.com/opus/1089419451096367111\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1089419451096367111\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-3f9d4032
@@ -186,7 +207,8 @@ DTSTAMP:20250909T002709Z
 DTSTART;TZID=Asia/Shanghai:20250728T100000
 DTEND;TZID=Asia/Shanghai:20250903T035900
 SUMMARY:「『嗯呢』棋闻录」
-DESCRIPTION:https://www.bilibili.com/opus/1093495239777189911\n\n常规活动,邦布,联机挑战,策略,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1093495239777189911\n\n常规活
+ 动,邦布,联机挑战,策略,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-40578054
@@ -194,7 +216,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250827T040000
 DTEND;TZID=Asia/Shanghai:20250901T035900
 SUMMARY:「数据悬赏-实战模拟」第七期
-DESCRIPTION:https://www.bilibili.com/opus/1105277194074062857\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1105277194074062857\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-415237c5
@@ -202,7 +225,15 @@ DTSTAMP:20250905T200137Z
 DTSTART;TZID=Asia/Shanghai:20240528T120000
 DTEND;TZID=Asia/Shanghai:20240718T235900
 SUMMARY:「行前采购」
-DESCRIPTION:「行前采购」预抽卡网页活动现已正式开启！参与活动最高获得A级音擎<span style="display: inline-block;"><span class="img-tx2" style="display: inline-block;background:#db4add;">[[文件:武器图标-时光切片.png|30px|时光切片|link=时光切片]]</span>&nbsp;&nbsp;[[时光切片]]&nbsp;</span>、<span style="display: inline-block;"><span class="img-tx2" style="display: inline-block;background:#f3b539;">[[文件:卡池相关-邦布券.png|30px|邦布券|link=邦布券]]</span>&nbsp;&nbsp;[[邦布券]]&nbsp;</span>、A级驱动盘等游戏内道具奖励。\n\nhttps://b23.tv/wHv7bPb\n\n网页活动,材料
+DESCRIPTION:「行前采购」预抽卡网页活动现已正式开启！参
+ 与活动最高获得A级音擎<span style="display: inline-block;"><span 
+ class="img-tx2" style="display: inline-block;background:#db4add;">[[文件
+ :武器图标-时光切片.png|30px|时光切片|link=时光切片]]</span
+ >&nbsp;&nbsp;[[时光切片]]&nbsp;</span>、<span style="display: inline-
+ block;"><span class="img-tx2" style="display: inline-block;background:#f3b
+ 539;">[[文件:卡池相关-邦布券.png|30px|邦布券|link=邦布券]]<
+ /span>&nbsp;&nbsp;[[邦布券]]&nbsp;</span>、A级驱动盘等游戏内
+ 道具奖励。\n\nhttps://b23.tv/wHv7bPb\n\n网页活动,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-417ec8be
@@ -210,7 +241,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240906T100000
 DTEND;TZID=Asia/Shanghai:20240916T035900
 SUMMARY:「实境战术演练」
-DESCRIPTION:https://www.bilibili.com/opus/973170871974756391?spm_id_from=333.999.0.0\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/973170871974756391?spm_id_from=33
+ 3.999.0.0\n\n常规活动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-49a0cf1f
@@ -218,7 +250,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240816T100000
 DTEND;TZID=Asia/Shanghai:20240826T035900
 SUMMARY:「金牌售后」
-DESCRIPTION:https://t.bilibili.com/965409004939378692?tab=2\n\n常规活动,音游
+DESCRIPTION:https://t.bilibili.com/965409004939378692?tab=2\n\n常规活动
+ ,音游
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-4dc40689
@@ -226,7 +259,10 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250606T110000
 DTEND;TZID=Asia/Shanghai:20250714T235900
 SUMMARY:「集结委托：回归丽都」第四期
-DESCRIPTION:亲爱的绳匠，《绝区零》2.0全新版本「云霞同归处」现已开启。邀请好友回归新艾利都，完成集结委托的活动任务，最高可获得740菲林的奖励。\n\nhttps://www.bilibili.com/opus/1075220675765993481\n\n网页活动,回归
+DESCRIPTION:亲爱的绳匠，《绝区零》2.0全新版本「云霞同归
+ 处」现已开启。邀请好友回归新艾利都，完成集结委托
+ 的活动任务，最高可获得740菲林的奖励。\n\nhttps://www.bili
+ bili.com/opus/1075220675765993481\n\n网页活动,回归
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-4dca16ad
@@ -234,7 +270,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250427T100000
 DTEND;TZID=Asia/Shanghai:20250512T035900
 SUMMARY:「邦邦冲冲冲」
-DESCRIPTION:https://www.bilibili.com/opus/1059637583054635009\n\n常规活动,邦布,联机挑战
+DESCRIPTION:https://www.bilibili.com/opus/1059637583054635009\n\n常规活
+ 动,邦布,联机挑战
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-4e176a4b
@@ -242,7 +279,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250618T040000
 DTEND;TZID=Asia/Shanghai:20250623T035900
 SUMMARY:「特别清剿-三倍赏金」
-DESCRIPTION:https://t.bilibili.com/1078930146660974599\n\n特殊活动,周年活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1078930146660974599\n\n特殊活动,周
+ 年活动,战斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-4f4842d4
@@ -250,7 +288,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250606T110000
 DTEND;TZID=Asia/Shanghai:20250715T035900
 SUMMARY:「澄辉礼函」
-DESCRIPTION:https://www.bilibili.com/opus/1073827725545832453\n\n额外活动,周年活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1073827725545832453\n\n额外活
+ 动,周年活动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-5028aa6d
@@ -258,7 +297,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241106T110000
 DTEND;TZID=Asia/Shanghai:20241217T035900
 SUMMARY:「全新放送」第三期
-DESCRIPTION:https://www.bilibili.com/opus/996178152788066345\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/996178152788066345\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-51b7b925
@@ -266,7 +306,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250514T100000
 DTEND;TZID=Asia/Shanghai:20250605T035900
 SUMMARY:「乘上春日的影像」
-DESCRIPTION:https://www.bilibili.com/opus/1066320981658697753\n\n常规活动,拍照
+DESCRIPTION:https://www.bilibili.com/opus/1066320981658697753\n\n常规活
+ 动,拍照
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-5229344a
@@ -274,7 +315,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250316T100000
 DTEND;TZID=Asia/Shanghai:20250331T035900
 SUMMARY:「送货不易 大猫叹气」
-DESCRIPTION:https://www.bilibili.com/opus/1044052005765513221\n\n常规活动,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1044052005765513221\n\n常规活
+ 动,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-55377db7
@@ -282,7 +324,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250326T040000
 DTEND;TZID=Asia/Shanghai:20250331T035900
 SUMMARY:「先遣赏金-定期清剿」第五期
-DESCRIPTION:https://t.bilibili.com/1047758992012476423\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1047758992012476423\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-56d19460
@@ -290,7 +333,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241204T100000
 DTEND;TZID=Asia/Shanghai:20241216T035900
 SUMMARY:「当三明治来敲门」
-DESCRIPTION:https://www.bilibili.com/opus/1006197450326671369\n\n常规活动,拍照,模拟,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1006197450326671369\n\n常规活
+ 动,拍照,模拟,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-575b7188
@@ -298,7 +342,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250705T100000
 DTEND;TZID=Asia/Shanghai:20250715T035900
 SUMMARY:「『141』电池艺术」
-DESCRIPTION:https://www.bilibili.com/opus/1085609679790276611\n\n常规活动,材料
+DESCRIPTION:https://www.bilibili.com/opus/1085609679790276611\n\n常规活
+ 动,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-599f50b7
@@ -306,7 +351,11 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240317T120000
 DTEND;TZID=Asia/Shanghai:20240324T115900
 SUMMARY:「箱庭之内」
-DESCRIPTION:箱内的微缩布景已就位。亲爱的绳匠，你准备好了吗？「箱庭之内」网页活动限时开启，参与测一测活动即有机会获取「喧响测试」测试资格、精美游戏周边与米游社活动限定头像框奖励！\n\nhttps://zzz.mihoyo.com/news/122908\n\n网页活动,无
+DESCRIPTION:箱内的微缩布景已就位。亲爱的绳匠，你准备好
+ 了吗？「箱庭之内」网页活动限时开启，参与测一测活
+ 动即有机会获取「喧响测试」测试资格、精美游戏周边
+ 与米游社活动限定头像框奖励！\n\nhttps://zzz.mihoyo.com/news/
+ 122908\n\n网页活动,无
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-5efdc836
@@ -314,7 +363,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240930T040000
 DTEND;TZID=Asia/Shanghai:20241005T035900
 SUMMARY:「数据悬赏-实战模拟」
-DESCRIPTION:https://www.bilibili.com/opus/982076916177567763\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/982076916177567763\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6108d950
@@ -322,7 +372,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250214T100000
 DTEND;TZID=Asia/Shanghai:20250310T035900
 SUMMARY:「厄匹斯极钓大师赛」
-DESCRIPTION:https://www.bilibili.com/opus/1032918162031509521\n\n常驻活动,常规活动,钓鱼,剧情,拍照,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1032918162031509521\n\n常驻活
+ 动,常规活动,钓鱼,剧情,拍照,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-615bd46c
@@ -330,7 +381,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240802T100000
 DTEND;TZID=Asia/Shanghai:20240812T035900
 SUMMARY:「『141』限贩集市」
-DESCRIPTION:https://t.bilibili.com/960182888958001189?tab=2\n\n常规活动,材料
+DESCRIPTION:https://t.bilibili.com/960182888958001189?tab=2\n\n常规活动
+ ,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-62f4c362
@@ -338,7 +390,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241122T040000
 DTEND;TZID=Asia/Shanghai:20241127T035900
 SUMMARY:「数据悬赏-实战模拟」第二期
-DESCRIPTION:https://www.bilibili.com/opus/1001744430414168103\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1001744430414168103\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-65d67e82
@@ -346,7 +399,14 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20231104T140000
 DTEND;TZID=Asia/Shanghai:20231116T135900
 SUMMARY:「三明治香气的梦想」
-DESCRIPTION:「三明治香气的梦想」网页活动正式开启参与活动即有机会获取「降噪测试」资格、精美游戏周边与米游币奖励！不知何时开始，一家横空出世的三明治店铺和一只厨艺精湛的主厨邦布，成为了近期热门话题。「总觉得在主厨的电子屏下，隐藏着不为人知的故事呢。」店铺的新晋死忠粉们议论道。掩盖在这三明治香气背后的秘密究竟是..？\n\nhttps://zzz.mihoyo.com/news/113529\n\n网页活动,无
+DESCRIPTION:「三明治香气的梦想」网页活动正式开启参与活
+ 动即有机会获取「降噪测试」资格、精美游戏周边与米
+ 游币奖励！不知何时开始，一家横空出世的三明治店铺
+ 和一只厨艺精湛的主厨邦布，成为了近期热门话题。「
+ 总觉得在主厨的电子屏下，隐藏着不为人知的故事呢。
+ 」店铺的新晋死忠粉们议论道。掩盖在这三明治香气背
+ 后的秘密究竟是..？\n\nhttps://zzz.mihoyo.com/news/113529\n\n网页
+ 活动,无
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-67edc696
@@ -354,7 +414,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240807T040000
 DTEND;TZID=Asia/Shanghai:20240812T035900
 SUMMARY:「咖啡魔药学-调律」
-DESCRIPTION:https://t.bilibili.com/962038314635886644?tab=2\n\n特殊活动,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/962038314635886644?tab=2\n\n特殊活动
+ ,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6aa0d7f3
@@ -362,7 +423,11 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250124T100000
 DTEND;TZID=Asia/Shanghai:20250205T035900
 SUMMARY:「美梦如约而至」
-DESCRIPTION:约定的聚餐近在眼前，突发全员爽约危机！好消息，您只需付出一点点额外电费，即可消除烦恼。帮助 Fairy 赚取电费，解决朋友们的烦恼，守护期盼已久的聚餐吧。\n\nhttps://www.bilibili.com/opus/1025870120678850566\n\n网页活动,常规活动,收藏品
+DESCRIPTION:约定的聚餐近在眼前，突发全员爽约危机！好消
+ 息，您只需付出一点点额外电费，即可消除烦恼。帮助 F
+ airy 赚取电费，解决朋友们的烦恼，守护期盼已久的聚餐
+ 吧。\n\nhttps://www.bilibili.com/opus/1025870120678850566\n\n网页活
+ 动,常规活动,收藏品
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6ae5bd13
@@ -370,7 +435,8 @@ DTSTAMP:20251008T002814Z
 DTSTART;TZID=Asia/Shanghai:20250806T100000
 DTEND;TZID=Asia/Shanghai:20250825T035900
 SUMMARY:「幽灵船大冒险」
-DESCRIPTION:https://www.bilibili.com/opus/1097488270850261030\n\n常规活动,战斗,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1097488270850261030\n\n常规活
+ 动,战斗,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6c4868a5
@@ -378,7 +444,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250606T110000
 DTEND;TZID=Asia/Shanghai:20250716T055900
 SUMMARY:「庆典专属频道」
-DESCRIPTION:https://www.bilibili.com/opus/1073827725545832453\n\n额外活动,周年活动,代理人获取,音擎获取
+DESCRIPTION:https://www.bilibili.com/opus/1073827725545832453\n\n额外活
+ 动,周年活动,代理人获取,音擎获取
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6e7dbf3d
@@ -386,7 +453,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250129T100000
 DTEND;TZID=Asia/Shanghai:20250311T035900
 SUMMARY:「贺岁嘉仪」
-DESCRIPTION:https://www.bilibili.com/opus/1026978222274773008\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1026978222274773008\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6fc4e4e5
@@ -394,7 +462,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250123T100000
 DTEND;TZID=Asia/Shanghai:20250310T035900
 SUMMARY:「如愿璀璨之日」
-DESCRIPTION:https://www.bilibili.com/opus/1024829793703559172\n\n常驻活动,版本活动,战斗,剧情,时装获取,收藏品,联机挑战,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1024829793703559172\n\n常驻活
+ 动,版本活动,战斗,剧情,时装获取,收藏品,联机挑战,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-7041a316
@@ -402,7 +471,10 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240925T110000
 DTEND;TZID=Asia/Shanghai:20241021T000000
 SUMMARY:「集结委托：回归丽都」
-DESCRIPTION:亲爱的绳匠，《绝区零》1.2全新版本「火狱骑行」现已开启。邀请你的好友回归新艾利都，完成集结委托的挑战内容，最高可获得510菲林的奖励。\n\nhttps://www.bilibili.com/opus/980967526123962384\n\n网页活动,回归
+DESCRIPTION:亲爱的绳匠，《绝区零》1.2全新版本「火狱骑行
+ 」现已开启。邀请你的好友回归新艾利都，完成集结委
+ 托的挑战内容，最高可获得510菲林的奖励。\n\nhttps://www.b
+ ilibili.com/opus/980967526123962384\n\n网页活动,回归
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-71325a29
@@ -410,7 +482,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250402T120000
 DTEND;TZID=Asia/Shanghai:20250421T035900
 SUMMARY:「归零校准」
-DESCRIPTION:河川彼岸的话语，寄宿于她的眼眸。\n\nhttps://www.bilibili.com/opus/1050361742207483909\n\n专题放映,剧情,射击
+DESCRIPTION:河川彼岸的话语，寄宿于她的眼眸。\n\nhttps://www
+ .bilibili.com/opus/1050361742207483909\n\n专题放映,剧情,射击
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-72075568
@@ -418,7 +491,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240904T040000
 DTEND;TZID=Asia/Shanghai:20240909T035900
 SUMMARY:「咖啡魔药学-实战模拟室」
-DESCRIPTION:https://www.bilibili.com/opus/972428701635444772?spm_id_from=333.999.0.0\n\n特殊活动,材料
+DESCRIPTION:https://www.bilibili.com/opus/972428701635444772?spm_id_from=33
+ 3.999.0.0\n\n特殊活动,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-738d3cdd
@@ -426,7 +500,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240729T100000
 DTEND;TZID=Asia/Shanghai:20240805T035900
 SUMMARY:「内有恶犬」
-DESCRIPTION:https://t.bilibili.com/958698548029816867\n\n常规活动,电玩,联机挑战
+DESCRIPTION:https://t.bilibili.com/958698548029816867\n\n常规活动,电
+ 玩,联机挑战
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-74ab58cd
@@ -434,7 +509,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241016T100000
 DTEND;TZID=Asia/Shanghai:20241028T035900
 SUMMARY:「漫行于以太虚境」
-DESCRIPTION:https://www.bilibili.com/opus/988014536635187204\n\n常规活动,走格子
+DESCRIPTION:https://www.bilibili.com/opus/988014536635187204\n\n常规活
+ 动,走格子
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-74cf5708
@@ -442,7 +518,9 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241106T110000
 DTEND;TZID=Asia/Shanghai:20241217T035900
 SUMMARY:「断层之谜」
-DESCRIPTION:徘徊的怪影，昨日的谜团。\n\nhttps://www.bilibili.com/opus/996178152792260627\n\n版本活动,常驻活动,剧情,走格子,邦布获取
+DESCRIPTION:徘徊的怪影，昨日的谜团。\n\nhttps://www.bilibili.co
+ m/opus/996178152792260627\n\n版本活动,常驻活动,剧情,走格子,
+ 邦布获取
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-74de65fc
@@ -450,7 +528,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250519T100000
 DTEND;TZID=Asia/Shanghai:20250605T035900
 SUMMARY:「镜花异游记」
-DESCRIPTION:https://www.bilibili.com/opus/1068168676637671443\n\n常规活动,委托
+DESCRIPTION:https://www.bilibili.com/opus/1068168676637671443\n\n常规活
+ 动,委托
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-75ba777d
@@ -458,7 +537,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241016T100000
 DTEND;TZID=Asia/Shanghai:20241105T035900
 SUMMARY:「『嗯呢』从天降」第三期
-DESCRIPTION:https://www.bilibili.com/opus/988014278966509574\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/988014278966509574\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-7aac276f
@@ -466,7 +546,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241218T110000
 DTEND;TZID=Asia/Shanghai:20250121T035900
 SUMMARY:「BFF友谊麦岁！」
-DESCRIPTION:https://www.bilibili.com/opus/1011841290754588675\n\n特殊活动,联动
+DESCRIPTION:https://www.bilibili.com/opus/1011841290754588675\n\n特殊活
+ 动,联动
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-7bf8a31e
@@ -474,7 +555,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250625T100000
 DTEND;TZID=Asia/Shanghai:20250715T035900
 SUMMARY:「『嗯呢』大惊喜！」
-DESCRIPTION:https://www.bilibili.com/opus/1073827725545832453\n\n额外活动,周年活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1073827725545832453\n\n额外活
+ 动,周年活动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-7c52f94a
@@ -482,7 +564,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250606T110000
 DTEND;TZID=Asia/Shanghai:20250707T035900
 SUMMARY:「『钢魂：黄金之绊』」
-DESCRIPTION:https://www.bilibili.com/opus/1074944846492336146\n\n常规活动,战斗,名片,剧情,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1074944846492336146\n\n常规活
+ 动,战斗,名片,剧情,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-83fd50c5
@@ -490,7 +573,9 @@ DTSTAMP:20251008T002814Z
 DTSTART;TZID=Asia/Shanghai:20250904T110000
 DTEND;TZID=Asia/Shanghai:20251013T035900
 SUMMARY:「奇花异旅」
-DESCRIPTION:「席德」看上去有些不对劲，她开始思考更多的事，关于花儿，关于「老席德」，关于生命。\n\nhttps://www.bilibili.com/opus/1107879944261730354\n\n专题放映,剧情,战斗
+DESCRIPTION:「席德」看上去有些不对劲，她开始思考更多的
+ 事，关于花儿，关于「老席德」，关于生命。\n\nhttps://ww
+ w.bilibili.com/opus/1107879944261730354\n\n专题放映,剧情,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-889b764f
@@ -498,7 +583,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250312T110000
 DTEND;TZID=Asia/Shanghai:20250422T035900
 SUMMARY:「全新放送」第五期
-DESCRIPTION:https://www.bilibili.com/opus/1043012194186297349\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1043012194186297349\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-8a8b0f13
@@ -506,7 +592,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240719T100000
 DTEND;TZID=Asia/Shanghai:20240726T035900
 SUMMARY:「别太贪吃」
-DESCRIPTION:https://t.bilibili.com/954987696322773016?tab=2\n\n常规活动,电玩,联机挑战
+DESCRIPTION:https://t.bilibili.com/954987696322773016?tab=2\n\n常规活动
+ ,电玩,联机挑战
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-8b25cc86
@@ -514,7 +601,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241202T040000
 DTEND;TZID=Asia/Shanghai:20241216T035900
 SUMMARY:「帮帮凯伊」
-DESCRIPTION:https://www.bilibili.com/opus/1005455279984214021\n\n常规活动,任务
+DESCRIPTION:https://www.bilibili.com/opus/1005455279984214021\n\n常规活
+ 动,任务
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-8d84a195
@@ -522,7 +610,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250115T040000
 DTEND;TZID=Asia/Shanghai:20250120T035900
 SUMMARY:「先遣赏金-定期清剿」第三期
-DESCRIPTION:https://t.bilibili.com/1021783023375351811\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1021783023375351811\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-8ddd7201
@@ -530,7 +619,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240821T100000
 DTEND;TZID=Asia/Shanghai:20240923T035900
 SUMMARY:「沙罗黄金周」
-DESCRIPTION:https://t.bilibili.com/967233507039379465?tab=2\n\n版本活动,战斗,音游,音擎获取,剧情,走格子
+DESCRIPTION:https://t.bilibili.com/967233507039379465?tab=2\n\n版本活动
+ ,战斗,音游,音擎获取,剧情,走格子
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-8fbec6ca
@@ -538,7 +628,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250113T110000
 DTEND;TZID=Asia/Shanghai:20250129T035900
 SUMMARY:「帷幕将启之时」
-DESCRIPTION:https://www.bilibili.com/opus/1021040857314230277\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1021040857314230277\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-9141b29e
@@ -546,7 +637,9 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250312T110000
 DTEND;TZID=Asia/Shanghai:20250421T035900
 SUMMARY:「银心锡兵之歌」
-DESCRIPTION:安比被卷入了与她的过去有关的事件中…这个决断，只能由她来做。\n\nhttps://www.bilibili.com/opus/1043014771175063557\n\n专题放映,战斗,剧情
+DESCRIPTION:安比被卷入了与她的过去有关的事件中…这个决
+ 断，只能由她来做。\n\nhttps://www.bilibili.com/opus/1043014771175
+ 063557\n\n专题放映,战斗,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-9257f7cb
@@ -554,7 +647,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250531T040000
 DTEND;TZID=Asia/Shanghai:20250605T035900
 SUMMARY:「数据悬赏-实战模拟」第六期
-DESCRIPTION:https://www.bilibili.com/opus/1072250613534818326\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1072250613534818326\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-928c8774
@@ -562,7 +656,10 @@ DTSTAMP:20250905T200137Z
 DTSTART;TZID=Asia/Shanghai:20250117T120000
 DTEND;TZID=Asia/Shanghai:20250131T235900
 SUMMARY:「若能化作天琴」
-DESCRIPTION:当霓虹与灯影散去，星耀奏响永恒的诗篇。「若能化作天琴」有奖网页活动现已开启！参与活动完成系列任务，必得菲林、丁尼等奖励！\n\nhttps://www.bilibili.com/opus/1023267370527883269\n\n网页活动,创意
+DESCRIPTION:当霓虹与灯影散去，星耀奏响永恒的诗篇。「若
+ 能化作天琴」有奖网页活动现已开启！参与活动完成系
+ 列任务，必得菲林、丁尼等奖励！\n\nhttps://www.bilibili.com/
+ opus/1023267370527883269\n\n网页活动,创意
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-94af193d
@@ -570,7 +667,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241127T120000
 DTEND;TZID=Asia/Shanghai:20241216T035900
 SUMMARY:「常胜冠军」
-DESCRIPTION:https://www.bilibili.com/opus/1003600365217644578\n\n专题放映,剧情,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1003600365217644578\n\n专题放
+ 映,剧情,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-97a19e05
@@ -578,7 +676,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250806T100000
 DTEND;TZID=Asia/Shanghai:20250903T035900
 SUMMARY:「『嗯呢』从天降」第九期
-DESCRIPTION:https://www.bilibili.com/opus/1097206091497865225\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1097206091497865225\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-98c77955
@@ -586,7 +685,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250305T040000
 DTEND;TZID=Asia/Shanghai:20250310T035900
 SUMMARY:「数据悬赏-实战模拟」第四期
-DESCRIPTION:https://www.bilibili.com/opus/1039966203359002624\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1039966203359002624\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-9ad4cab7
@@ -594,7 +694,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250717T100000
 DTEND;TZID=Asia/Shanghai:20250903T035900
 SUMMARY:「仲夏游梦绮谭」
-DESCRIPTION:https://www.bilibili.com/opus/1089413302862217249\n\n版本活动,常驻活动,时装获取,剧情,射击,钓鱼
+DESCRIPTION:https://www.bilibili.com/opus/1089413302862217249\n\n版本活
+ 动,常驻活动,时装获取,剧情,射击,钓鱼
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-a0de9fe1
@@ -602,7 +703,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240704T100000
 DTEND;TZID=Asia/Shanghai:20240813T035900
 SUMMARY:「新城观览护照」
-DESCRIPTION:https://t.bilibili.com/949796369335320583?tab=2\n\n额外活动,签到
+DESCRIPTION:https://t.bilibili.com/949796369335320583?tab=2\n\n额外活动
+ ,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-a4b2d53c
@@ -610,7 +712,12 @@ DTSTAMP:20250905T200137Z
 DTSTART;TZID=Asia/Shanghai:20241206T203000
 DTEND;TZID=Asia/Shanghai:20241217T235900
 SUMMARY:1.4版本「星流霆击」预约活动
-DESCRIPTION:亲爱的绳匠，《绝区零》1.4版本「星流霆击」预约活动现已开启。立即预约1.4版本，可得160菲林。邀请好友一同预约，解锁里程碑奖励，可以获得代理人等级提升包（40级至50级）、限定游戏内名片奖励。快来参与活动领好礼吧！\n\nhttps://t.bilibili.com/1007814226347032608\n\n网页活动,名片
+DESCRIPTION:亲爱的绳匠，《绝区零》1.4版本「星流霆击」预
+ 约活动现已开启。立即预约1.4版本，可得160菲林。邀请
+ 好友一同预约，解锁里程碑奖励，可以获得代理人等级
+ 提升包（40级至50级）、限定游戏内名片奖励。快来参与
+ 活动领好礼吧！\n\nhttps://t.bilibili.com/1007814226347032608\n\n网
+ 页活动,名片
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-a4d49223
@@ -618,7 +725,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250613T100000
 DTEND;TZID=Asia/Shanghai:20250630T035900
 SUMMARY:「全息强袭战域」
-DESCRIPTION:https://www.bilibili.com/opus/1077078586282737705\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1077078586282737705\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-a8a1bce1
@@ -626,7 +734,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240814T110000
 DTEND;TZID=Asia/Shanghai:20240924T035900
 SUMMARY:「全新放送」
-DESCRIPTION:https://t.bilibili.com/965006996030881799\n\n额外活动,签到
+DESCRIPTION:https://t.bilibili.com/965006996030881799\n\n额外活动,签
+ 到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-abb656bb
@@ -634,7 +743,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241220T100000
 DTEND;TZID=Asia/Shanghai:20250120T035900
 SUMMARY:「小邦布大战坏以骸」
-DESCRIPTION:https://www.bilibili.com/opus/1012552283956707335\n\n常规活动,名片,收藏品,邦布,策略
+DESCRIPTION:https://www.bilibili.com/opus/1012552283956707335\n\n常规活
+ 动,名片,收藏品,邦布,策略
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-abd0bd69
@@ -642,7 +752,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241021T040000
 DTEND;TZID=Asia/Shanghai:20241026T035900
 SUMMARY:「先遣赏金-定期清剿」
-DESCRIPTION:https://www.bilibili.com/opus/989869704807972870\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://www.bilibili.com/opus/989869704807972870\n\n特殊活
+ 动,战斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-ad09ab5f
@@ -650,7 +761,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250101T100000
 DTEND;TZID=Asia/Shanghai:20250121T035900
 SUMMARY:「『嗯呢』从天降」第五期
-DESCRIPTION:https://www.bilibili.com/opus/1016587835242708999\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1016587835242708999\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-adb7b761
@@ -658,7 +770,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241007T100000
 DTEND;TZID=Asia/Shanghai:20241021T035900
 SUMMARY:「赠尔•丽都」
-DESCRIPTION:https://www.bilibili.com/opus/984674512368828417\n\n常规活动,名片,解谜
+DESCRIPTION:https://www.bilibili.com/opus/984674512368828417\n\n常规活
+ 动,名片,解谜
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-add47905
@@ -666,7 +779,11 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241015T120000
 DTEND;TZID=Asia/Shanghai:20241021T235900
 SUMMARY:「柏妮思的燃油坊」
-DESCRIPTION:亲爱的绳匠：「柏妮思的燃油坊」有奖网页活动现已开启！完成关注官方账号、分享活动等任务即可参与抽奖，必得30菲林！有机会赢取PlayStation®5、安比1/7手办等惊喜好礼！\n\nhttps://www.bilibili.com/opus/988389596837445641\n\n网页活动,无
+DESCRIPTION:亲爱的绳匠：「柏妮思的燃油坊」有奖网页活动
+ 现已开启！完成关注官方账号、分享活动等任务即可参
+ 与抽奖，必得30菲林！有机会赢取PlayStation®5、安比1/7手
+ 办等惊喜好礼！\n\nhttps://www.bilibili.com/opus/988389596837445641\
+ n\n网页活动,无
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-b6323d84
@@ -674,7 +791,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250608T100000
 DTEND;TZID=Asia/Shanghai:20250714T035900
 SUMMARY:「缘于引力的邂逅」
-DESCRIPTION:https://www.bilibili.com/opus/1075598111029592069\n\n版本活动,常驻活动,音擎获取,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1075598111029592069\n\n版本活
+ 动,常驻活动,音擎获取,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-b7f7bcbe
@@ -682,7 +800,10 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241106T110000
 DTEND;TZID=Asia/Shanghai:20241202T235900
 SUMMARY:「集结委托：回归丽都」第二期
-DESCRIPTION:亲爱的绳匠，《绝区零》1.3全新版本「虚拟杀机」现已开启。邀请好友回归新艾利都，完成集结委托的活动任务，最高可获得510菲林的奖励。\n\nhttps://www.bilibili.com/opus/980967526123962384\n\n网页活动,回归
+DESCRIPTION:亲爱的绳匠，《绝区零》1.3全新版本「虚拟杀机
+ 」现已开启。邀请好友回归新艾利都，完成集结委托的
+ 活动任务，最高可获得510菲林的奖励。\n\nhttps://www.bilibil
+ i.com/opus/980967526123962384\n\n网页活动,回归
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-bad6c568
@@ -690,7 +811,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250312T110000
 DTEND;TZID=Asia/Shanghai:20250421T035900
 SUMMARY:「战斗吧！三尺英雄」
-DESCRIPTION:https://www.bilibili.com/opus/1043013482633494531\n\n版本活动,常驻活动,战斗,代理人获取,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1043013482633494531\n\n版本活
+ 动,常驻活动,战斗,代理人获取,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c09a02c7
@@ -698,7 +820,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241211T040000
 DTEND;TZID=Asia/Shanghai:20241216T035900
 SUMMARY:「先遣赏金-定期清剿」第二期
-DESCRIPTION:https://www.bilibili.com/opus/1008795042264907780\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://www.bilibili.com/opus/1008795042264907780\n\n特殊活
+ 动,战斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c2976e18
@@ -706,7 +829,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241127T100000
 DTEND;TZID=Asia/Shanghai:20241217T035900
 SUMMARY:「『嗯呢』从天降」第四期
-DESCRIPTION:https://www.bilibili.com/opus/1003600107530092608\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1003600107530092608\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c49364f4
@@ -714,7 +838,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250321T100000
 DTEND;TZID=Asia/Shanghai:20250407T035900
 SUMMARY:「零号空洞：掠影摧锋」
-DESCRIPTION:https://www.bilibili.com/opus/1045903566144798741\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1045903566144798741\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c717ee50
@@ -722,7 +847,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250820T100000
 DTEND;TZID=Asia/Shanghai:20250903T035900
 SUMMARY:「拼出澄辉夏日！」
-DESCRIPTION:https://www.bilibili.com/opus/1102308512679067665\n\n常规活动,解谜
+DESCRIPTION:https://www.bilibili.com/opus/1102308512679067665\n\n常规活
+ 动,解谜
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c807e086
@@ -730,7 +856,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250212T100000
 DTEND;TZID=Asia/Shanghai:20250311T035900
 SUMMARY:「『嗯呢』从天降」第六期
-DESCRIPTION:https://www.bilibili.com/opus/1032173414718111763\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1032173414718111763\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c8fe624a
@@ -738,7 +865,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250904T110000
 DTEND;TZID=Asia/Shanghai:20251014T035900
 SUMMARY:「全新放送」第八期
-DESCRIPTION:https://www.bilibili.com/opus/1107968850091048995\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1107968850091048995\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c9192b79
@@ -746,7 +874,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250226T100000
 DTEND;TZID=Asia/Shanghai:20250310T035900
 SUMMARY:「『141』环保计划」
-DESCRIPTION:https://www.bilibili.com/opus/1037368607162499090\n\n常规活动,材料
+DESCRIPTION:https://www.bilibili.com/opus/1037368607162499090\n\n常规活
+ 动,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c999a2ff
@@ -754,7 +883,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240830T100000
 DTEND;TZID=Asia/Shanghai:20240909T035900
 SUMMARY:「治安官的一天」
-DESCRIPTION:https://www.bilibili.com/opus/970573275736309792?spm_id_from=333.999.0.0\n\n常规活动,模拟,名片
+DESCRIPTION:https://www.bilibili.com/opus/970573275736309792?spm_id_from=33
+ 3.999.0.0\n\n常规活动,模拟,名片
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-cabc5641
@@ -762,7 +892,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250606T110000
 DTEND;TZID=Asia/Shanghai:20250623T035900
 SUMMARY:「金绳奖年度盛典」
-DESCRIPTION:https://www.bilibili.com/opus/1074940981049032724\n\n周年活动,网页活动,无
+DESCRIPTION:https://www.bilibili.com/opus/1074940981049032724\n\n周年活
+ 动,网页活动,无
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-cd2c2cf3
@@ -770,7 +901,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250128T100000
 DTEND;TZID=Asia/Shanghai:20250210T035900
 SUMMARY:「决战『金手指』之巅」
-DESCRIPTION:https://www.bilibili.com/opus/1024829278300143639\n\n常规活动,电玩,联机挑战
+DESCRIPTION:https://www.bilibili.com/opus/1024829278300143639\n\n常规活
+ 动,电玩,联机挑战
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-d1c26d67
@@ -778,7 +910,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250502T100000
 DTEND;TZID=Asia/Shanghai:20250519T035900
 SUMMARY:「美味食光全城热配」
-DESCRIPTION:https://www.bilibili.com/opus/1061489143462232065\n\n常规活动,拍照,模拟,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1061489143462232065\n\n常规活
+ 动,拍照,模拟,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-d32d60dc
@@ -786,7 +919,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250628T100000
 DTEND;TZID=Asia/Shanghai:20250714T035900
 SUMMARY:「美味大作战」
-DESCRIPTION:https://www.bilibili.com/opus/1082644863900450816\n\n特殊活动,模拟,联动
+DESCRIPTION:https://www.bilibili.com/opus/1082644863900450816\n\n特殊活
+ 动,模拟,联动
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-d375711e
@@ -794,7 +928,9 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250122T110000
 DTEND;TZID=Asia/Shanghai:20250310T035900
 SUMMARY:「鲨鲨艾莲之烦恼」
-DESCRIPTION:同伴们交换的秘密，编织成温柔的网，包裹住害怕失去的她。\n\nhttps://www.bilibili.com/opus/1024829278300143639\n\n专题放映,战斗,剧情
+DESCRIPTION:同伴们交换的秘密，编织成温柔的网，包裹住害
+ 怕失去的她。\n\nhttps://www.bilibili.com/opus/1024829278300143639\n\
+ n专题放映,战斗,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-d47e18c9
@@ -802,7 +938,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241116T100000
 DTEND;TZID=Asia/Shanghai:20241202T035900
 SUMMARY:「『嗯呢』助教计划」
-DESCRIPTION:https://www.bilibili.com/opus/999517919362678821\n\n常规活动,拍照,收藏品,邦布
+DESCRIPTION:https://www.bilibili.com/opus/999517919362678821\n\n常规活
+ 动,拍照,收藏品,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-d53ea9a1
@@ -810,7 +947,10 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250109T040000
 DTEND;TZID=Asia/Shanghai:20250120T035900
 SUMMARY:「协作设计师」
-DESCRIPTION:HIA的VR战斗关卡设计师西比尔正在俱乐部分发问卷；独立调查员们可以完成对应战斗、填写问卷，或者帮助西比尔邀请其他人完成问卷，领取她准备的奖励。\n\nhttps://www.bilibili.com/opus/1019556512318619655\n\n常规活动,任务
+DESCRIPTION:HIA的VR战斗关卡设计师西比尔正在俱乐部分发问
+ 卷；独立调查员们可以完成对应战斗、填写问卷，或者
+ 帮助西比尔邀请其他人完成问卷，领取她准备的奖励。\n
+ \nhttps://www.bilibili.com/opus/1019556512318619655\n\n常规活动,任务
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-d5e32c76
@@ -818,7 +958,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241223T100000
 DTEND;TZID=Asia/Shanghai:20250106T035900
 SUMMARY:「星芒闪耀之处」
-DESCRIPTION:https://www.bilibili.com/opus/1013251934142857241\n\n常规活动,委托
+DESCRIPTION:https://www.bilibili.com/opus/1013251934142857241\n\n常规活
+ 动,委托
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-d61f6a7d
@@ -826,7 +967,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241218T110000
 DTEND;TZID=Asia/Shanghai:20250312T055900
 SUMMARY:「特别访客」
-DESCRIPTION:https://www.bilibili.com/opus/1011841033091153954\n\n额外活动,代理人获取
+DESCRIPTION:https://www.bilibili.com/opus/1011841033091153954\n\n额外活
+ 动,代理人获取
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-d7719917
@@ -834,7 +976,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240918T040000
 DTEND;TZID=Asia/Shanghai:20240923T035900
 SUMMARY:「咖啡魔药学-调律」第二期
-DESCRIPTION:https://www.bilibili.com/opus/977623894087172096\n\n特殊活动,材料,驱动盘
+DESCRIPTION:https://www.bilibili.com/opus/977623894087172096\n\n特殊活
+ 动,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-dcf1a8a7
@@ -842,7 +985,9 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250103T100000
 DTEND;TZID=Asia/Shanghai:20250113T035900
 SUMMARY:「作战影像回顾」
-DESCRIPTION:莱安探员和塔莉调查员打乱了一些图像，它们正需要绳匠的帮助！\n\nhttps://www.bilibili.com/opus/1017337736517910566\n\n常规活动,解谜
+DESCRIPTION:莱安探员和塔莉调查员打乱了一些图像，它们正
+ 需要绳匠的帮助！\n\nhttps://www.bilibili.com/opus/1017337736517910
+ 566\n\n常规活动,解谜
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-df0960de
@@ -850,7 +995,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250122T110000
 DTEND;TZID=Asia/Shanghai:20250310T035900
 SUMMARY:「协律共契」
-DESCRIPTION:以歌声为引，唤醒灵魂的共鸣。\n\nhttps://www.bilibili.com/opus/1024829535996084225\n\n专题放映,战斗,剧情
+DESCRIPTION:以歌声为引，唤醒灵魂的共鸣。\n\nhttps://www.bilib
+ ili.com/opus/1024829535996084225\n\n专题放映,战斗,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-e23941f1
@@ -858,7 +1004,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250801T040000
 DTEND;TZID=Asia/Shanghai:20250806T035900
 SUMMARY:「先遣赏金-定期清剿」第七期
-DESCRIPTION:https://t.bilibili.com/1095628979538231315\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1095628979538231315\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-e4fe32c4
@@ -866,7 +1013,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241027T100000
 DTEND;TZID=Asia/Shanghai:20241104T035900
 SUMMARY:「『141』友情联络」
-DESCRIPTION:https://www.bilibili.com/opus/992096215870996488\n\n常规活动,材料
+DESCRIPTION:https://www.bilibili.com/opus/992096215870996488\n\n常规活
+ 动,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-e705b308
@@ -874,7 +1022,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241218T110000
 DTEND;TZID=Asia/Shanghai:20250121T035900
 SUMMARY:「全新放送」第四期
-DESCRIPTION:https://www.bilibili.com/opus/1011841033084862489\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1011841033084862489\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-e9a9af6e
@@ -882,7 +1031,8 @@ DTSTAMP:20251015T002855Z
 DTSTART;TZID=Asia/Shanghai:20250606T110000
 DTEND;TZID=Asia/Shanghai:20250716T055900
 SUMMARY:「澄辉观览指南」
-DESCRIPTION:https://wiki.biligame.com/zzz/%E3%80%8C%E6%BE%84%E8%BE%89%E8%A7%82%E8%A7%88%E6%8C%87%E5%8D%97%E3%80%8D\n\n常规活动,探索
+DESCRIPTION:https://wiki.biligame.com/zzz/%E3%80%8C%E6%BE%84%E8%BE%89%E8%A7
+ %82%E8%A7%88%E6%8C%87%E5%8D%97%E3%80%8D\n\n常规活动,探索
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-ea5c8c8f
@@ -890,7 +1040,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250217T100000
 DTEND;TZID=Asia/Shanghai:20250303T035900
 SUMMARY:「零号空洞：灾兆肃尽」
-DESCRIPTION:https://www.bilibili.com/opus/1034028840584740883\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1034028840584740883\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-eaa32cc5
@@ -898,7 +1049,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240724T100000
 DTEND;TZID=Asia/Shanghai:20240813T035900
 SUMMARY:「『嗯呢』从天降」
-DESCRIPTION:https://t.bilibili.com/956843122181013521?tab=2\n\n额外活动,签到
+DESCRIPTION:https://t.bilibili.com/956843122181013521?tab=2\n\n额外活动
+ ,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-ed6cbf5a
@@ -906,7 +1058,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250514T100000
 DTEND;TZID=Asia/Shanghai:20250605T035900
 SUMMARY:「『嗯呢』从天降」第八期
-DESCRIPTION:https://www.bilibili.com/opus/1066324847160721408\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1066324847160721408\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-ed77960f
@@ -914,7 +1067,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241111T100000
 DTEND;TZID=Asia/Shanghai:20241125T035900
 SUMMARY:「电子战场乱斗」
-DESCRIPTION:https://www.bilibili.com/opus/997662493461446658\n\n常规活动,战斗,邦布
+DESCRIPTION:https://www.bilibili.com/opus/997662493461446658\n\n常规活
+ 动,战斗,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-ed953d96
@@ -922,7 +1076,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250423T110000
 DTEND;TZID=Asia/Shanghai:20250605T035900
 SUMMARY:「全新放送」第六期
-DESCRIPTION:https://www.bilibili.com/opus/1058613233385996326\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1058613233385996326\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-eea7fb82
@@ -930,7 +1085,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240913T100000
 DTEND;TZID=Asia/Shanghai:20240923T035900
 SUMMARY:「第一幕，第一镜！」
-DESCRIPTION:https://www.bilibili.com/opus/975768468173357059?spm_id_from=333.999.0.0\n\n常规活动,拍照
+DESCRIPTION:https://www.bilibili.com/opus/975768468173357059?spm_id_from=33
+ 3.999.0.0\n\n常规活动,拍照
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-ef94e524
@@ -938,7 +1094,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240930T100000
 DTEND;TZID=Asia/Shanghai:20241014T035900
 SUMMARY:「切勿独行」
-DESCRIPTION:https://www.bilibili.com/opus/982076916172324873\n\n常规活动,电玩
+DESCRIPTION:https://www.bilibili.com/opus/982076916172324873\n\n常规活
+ 动,电玩
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f1210075
@@ -946,7 +1103,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241230T100000
 DTEND;TZID=Asia/Shanghai:20250120T035900
 SUMMARY:「轻羽逐风」
-DESCRIPTION:https://www.bilibili.com/opus/1015845660585361415\n\n专题放映,剧情,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1015845660585361415\n\n专题放
+ 映,剧情,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f171ebc4
@@ -954,7 +1112,12 @@ DTSTAMP:20250905T200137Z
 DTSTART;TZID=Asia/Shanghai:20250523T203000
 DTEND;TZID=Asia/Shanghai:20250605T235900
 SUMMARY:2.0版本「云霞同归处」预约活动
-DESCRIPTION:亲爱的绳匠，《绝区零》2.0版本「云霞同归处」预约活动现已开启。立即预约2.0版本，可得320菲林。邀请好友一同预约，解锁里程碑奖励，还可获得预约限定称号、任意代理人等级提升包（0~40级）等奖励。快来参与活动领好礼吧！\n\nhttps://t.bilibili.com/1070157858525413377\n\n网页活动,无
+DESCRIPTION:亲爱的绳匠，《绝区零》2.0版本「云霞同归处」
+ 预约活动现已开启。立即预约2.0版本，可得320菲林。邀
+ 请好友一同预约，解锁里程碑奖励，还可获得预约限定
+ 称号、任意代理人等级提升包（0~40级）等奖励。快来参
+ 与活动领好礼吧！\n\nhttps://t.bilibili.com/1070157858525413377\n\n
+ 网页活动,无
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f28057dd
@@ -962,7 +1125,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250523T100000
 DTEND;TZID=Asia/Shanghai:20250605T035900
 SUMMARY:「惊喜派送中」
-DESCRIPTION:https://www.bilibili.com/opus/1069281932149260320\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1069281932149260320\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f4b9e508
@@ -970,7 +1134,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250221T100000
 DTEND;TZID=Asia/Shanghai:20250303T035900
 SUMMARY:「本日推荐影片」
-DESCRIPTION:https://www.bilibili.com/opus/1035513181285384197\n\n常规活动,模拟
+DESCRIPTION:https://www.bilibili.com/opus/1035513181285384197\n\n常规活
+ 动,模拟
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f66871c8
@@ -978,7 +1143,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240724T040000
 DTEND;TZID=Asia/Shanghai:20240731T035900
 SUMMARY:「大师之作」
-DESCRIPTION:https://t.bilibili.com/956843122388631576?tab=2\n\n特殊活动,材料
+DESCRIPTION:https://t.bilibili.com/956843122388631576?tab=2\n\n特殊活动
+ ,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f6ec0027
@@ -986,7 +1152,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241025T100000
 DTEND;TZID=Asia/Shanghai:20241101T035900
 SUMMARY:「内有恶犬」第二期
-DESCRIPTION:https://www.bilibili.com/opus/991354045520150530\n\n常规活动,电玩,联机挑战
+DESCRIPTION:https://www.bilibili.com/opus/991354045520150530\n\n常规活
+ 动,电玩,联机挑战
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f759bc12
@@ -994,7 +1161,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250416T040000
 DTEND;TZID=Asia/Shanghai:20250421T035900
 SUMMARY:「数据悬赏-实战模拟」第五期
-DESCRIPTION:https://www.bilibili.com/opus/1055551780712087552\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1055551780712087552\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-fa012941
@@ -1002,7 +1170,9 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20250625T120000
 DTEND;TZID=Asia/Shanghai:20250714T035900
 SUMMARY:「虎啸有风生」
-DESCRIPTION:林深时虎啸风生，晦暝处跷蹊难度。纵有恶徒奸贼多端诡计，且看福福大侠惩奸除恶！\n\nhttps://www.bilibili.com/opus/1081902693532827657\n\n专题放映,剧情,战斗
+DESCRIPTION:林深时虎啸风生，晦暝处跷蹊难度。纵有恶徒奸
+ 贼多端诡计，且看福福大侠惩奸除恶！\n\nhttps://www.bilibil
+ i.com/opus/1081902693532827657\n\n专题放映,剧情,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-fa3964f9
@@ -1010,7 +1180,8 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20240704T100000
 DTEND;TZID=Asia/Shanghai:20240813T035900
 SUMMARY:「狡兔心意」
-DESCRIPTION:https://t.bilibili.com/949796369302814726?tab=2\n\n额外活动,签到
+DESCRIPTION:https://t.bilibili.com/949796369302814726?tab=2\n\n额外活动
+ ,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-fae91fec
@@ -1018,7 +1189,10 @@ DTSTAMP:20250905T195844Z
 DTSTART;TZID=Asia/Shanghai:20241218T110000
 DTEND;TZID=Asia/Shanghai:20250120T235900
 SUMMARY:「集结委托：回归丽都」第三期
-DESCRIPTION:亲爱的绳匠，《绝区零》1.4全新版本「星流霆击」现已开启。邀请好友回归新艾利都，完成集结委托的活动任务，最高可获得740菲林的奖励。\n\nhttps://www.bilibili.com/opus/980967526123962384\n\n网页活动,回归
+DESCRIPTION:亲爱的绳匠，《绝区零》1.4全新版本「星流霆击
+ 」现已开启。邀请好友回归新艾利都，完成集结委托的
+ 活动任务，最高可获得740菲林的奖励。\n\nhttps://www.bilibil
+ i.com/opus/980967526123962384\n\n网页活动,回归
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-cb42f2f5
@@ -1026,7 +1200,8 @@ DTSTAMP:20251008T002814Z
 DTSTART;TZID=Asia/Shanghai:20250909T100000
 DTEND;TZID=Asia/Shanghai:20250929T035900
 SUMMARY:「寻梦瓶游记」
-DESCRIPTION:https://www.bilibili.com/opus/1110101301341978641\n\n常规活动,邦布,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1110101301341978641\n\n常规活
+ 动,邦布,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-fef3a92e
@@ -1034,7 +1209,8 @@ DTSTAMP:20250912T002713Z
 DTSTART;TZID=Asia/Shanghai:20250913T100000
 DTEND;TZID=Asia/Shanghai:20250929T035900
 SUMMARY:「激战聚光决胜」
-DESCRIPTION:https://www.bilibili.com/opus/1107967561537945601\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1107967561537945601\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-155269b2
@@ -1042,7 +1218,8 @@ DTSTAMP:20250917T002810Z
 DTSTART;TZID=Asia/Shanghai:20250918T040000
 DTEND;TZID=Asia/Shanghai:20250923T035900
 SUMMARY:「先遣赏金-定期清剿」第八期
-DESCRIPTION:https://t.bilibili.com/1113069982698176530\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1113069982698176530\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1293bbc1
@@ -1050,7 +1227,8 @@ DTSTAMP:20250923T002850Z
 DTSTART;TZID=Asia/Shanghai:20250924T100000
 DTEND;TZID=Asia/Shanghai:20251014T035900
 SUMMARY:「『嗯呢』从天降」第十期
-DESCRIPTION:https://www.bilibili.com/opus/1115308090168705043\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1115308090168705043\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c263441b
@@ -1058,7 +1236,8 @@ DTSTAMP:20251004T002659Z
 DTSTART;TZID=Asia/Shanghai:20250924T100000
 DTEND;TZID=Asia/Shanghai:20251009T035900
 SUMMARY:「问题士兵补习班」
-DESCRIPTION:https://www.bilibili.com/opus/1115311955614105601\n\n常规活动,战斗,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1115311955614105601\n\n常规活
+ 动,战斗,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-aa6dd9d1
@@ -1066,7 +1245,8 @@ DTSTAMP:20251008T002814Z
 DTSTART;TZID=Asia/Shanghai:20250929T100000
 DTEND;TZID=Asia/Shanghai:20251013T035900
 SUMMARY:「音跃狂潮」
-DESCRIPTION:https://www.bilibili.com/opus/1116780834446114832\n\n常规活动,音游,名片
+DESCRIPTION:https://www.bilibili.com/opus/1116780834446114832\n\n常规活
+ 动,音游,名片
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-cf561a77
@@ -1074,7 +1254,8 @@ DTSTAMP:20250929T002324Z
 DTSTART;TZID=Asia/Shanghai:20250929T100000
 DTEND;TZID=Asia/Shanghai:20251014T035900
 SUMMARY:「惊喜派送中」第二期
-DESCRIPTION:https://www.bilibili.com/opus/1117523004796960786\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1117523004796960786\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-66b11a7e
@@ -1082,7 +1263,8 @@ DTSTAMP:20251008T002814Z
 DTSTART;TZID=Asia/Shanghai:20251004T100000
 DTEND;TZID=Asia/Shanghai:20251013T035900
 SUMMARY:「『嗯呢』大寻宝」
-DESCRIPTION:https://www.bilibili.com/opus/1119007345535352833\n\n常规活动,邦布,剧情,收藏品
+DESCRIPTION:https://www.bilibili.com/opus/1119007345535352833\n\n常规活
+ 动,邦布,剧情,收藏品
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-b73ca817
@@ -1090,7 +1272,8 @@ DTSTAMP:20251008T002814Z
 DTSTART;TZID=Asia/Shanghai:20251009T040000
 DTEND;TZID=Asia/Shanghai:20251014T035900
 SUMMARY:「数据悬赏-实战模拟」第八期
-DESCRIPTION:https://www.bilibili.com/opus/1120866636881985544\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1120866636881985544\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-b1843366
@@ -1098,7 +1281,9 @@ DTSTAMP:20251015T002855Z
 DTSTART;TZID=Asia/Shanghai:20251015T110000
 DTEND;TZID=Asia/Shanghai:20251124T035900
 SUMMARY:「失梦者奇谭」
-DESCRIPTION:对于「空洞里的居民」，她似乎总有无穷无尽的好奇心。\n\nhttps://www.bilibili.com/opus/1123468098509209601\n\n专题放映,剧情,战斗
+DESCRIPTION:对于「空洞里的居民」，她似乎总有无穷无尽的
+ 好奇心。\n\nhttps://www.bilibili.com/opus/1123468098509209601\n\n专
+ 题放映,剧情,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-b2334315
@@ -1106,7 +1291,8 @@ DTSTAMP:20251015T002855Z
 DTSTART;TZID=Asia/Shanghai:20251016T110000
 DTEND;TZID=Asia/Shanghai:20251125T035900
 SUMMARY:「全新放送」第九期
-DESCRIPTION:https://www.bilibili.com/opus/1123557004395151361\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1123557004395151361\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c8fec792
@@ -1114,7 +1300,8 @@ DTSTAMP:20251015T002855Z
 DTSTART;TZID=Asia/Shanghai:20251015T110000
 DTEND;TZID=Asia/Shanghai:20251126T055900
 SUMMARY:「昔丘探索手册」
-DESCRIPTION:https://www.bilibili.com/opus/1123471964043739145\n\n常规活动,探索
+DESCRIPTION:https://www.bilibili.com/opus/1123471964043739145\n\n常规活
+ 动,探索
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-af282134
@@ -1122,7 +1309,8 @@ DTSTAMP:20251019T002522Z
 DTSTART;TZID=Asia/Shanghai:20251017T100000
 DTEND;TZID=Asia/Shanghai:20251124T035900
 SUMMARY:「残梦未尽之时」
-DESCRIPTION:https://www.bilibili.com/opus/1089413302862217249\n\n版本活动,常驻活动,代理人获取,剧情,战斗,策略
+DESCRIPTION:https://www.bilibili.com/opus/1089413302862217249\n\n版本活
+ 动,常驻活动,代理人获取,剧情,战斗,策略
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-ddca2b5d
@@ -1130,7 +1318,8 @@ DTSTAMP:20251021T002915Z
 DTSTART;TZID=Asia/Shanghai:20251022T100000
 DTEND;TZID=Asia/Shanghai:20251110T035900
 SUMMARY:「咔嚓！闪耀大进击」
-DESCRIPTION:https://www.bilibili.com/opus/1125686878670946325\n\n常规活动,战斗,拍照,名片
+DESCRIPTION:https://www.bilibili.com/opus/1125686878670946325\n\n常规活
+ 动,战斗,拍照,名片
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6f9f48ed
@@ -1138,7 +1327,8 @@ DTSTAMP:20251102T002513Z
 DTSTART;TZID=Asia/Shanghai:20251029T040000
 DTEND;TZID=Asia/Shanghai:20251103T035900
 SUMMARY:「先遣赏金-定期清剿」第九期
-DESCRIPTION:https://t.bilibili.com/1128284474882129939\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1128284474882129939\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-097a268e
@@ -1146,7 +1336,8 @@ DTSTAMP:20251105T002837Z
 DTSTART;TZID=Asia/Shanghai:20251105T100000
 DTEND;TZID=Asia/Shanghai:20251117T035900
 SUMMARY:「解忧轶事录」
-DESCRIPTION:https://www.bilibili.com/opus/1130974842383761425\n\n常规活动,模拟
+DESCRIPTION:https://www.bilibili.com/opus/1130974842383761425\n\n常规活
+ 动,模拟
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-60c3182d
@@ -1154,7 +1345,8 @@ DTSTAMP:20251105T002837Z
 DTSTART;TZID=Asia/Shanghai:20251105T100000
 DTEND;TZID=Asia/Shanghai:20251125T035900
 SUMMARY:「『嗯呢』从天降」第十一期
-DESCRIPTION:https://www.bilibili.com/opus/1130978707879493699\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1130978707879493699\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6e956a4c
@@ -1162,7 +1354,8 @@ DTSTAMP:20251116T002556Z
 DTSTART;TZID=Asia/Shanghai:20251112T100000
 DTEND;TZID=Asia/Shanghai:20251124T035900
 SUMMARY:「『141』环保艺展」
-DESCRIPTION:https://www.bilibili.com/opus/1133483532805472276\n\n常规活动,材料
+DESCRIPTION:https://www.bilibili.com/opus/1133483532805472276\n\n常规活
+ 动,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-cdf18948
@@ -1170,7 +1363,8 @@ DTSTAMP:20251125T002736Z
 DTSTART;TZID=Asia/Shanghai:20251119T040000
 DTEND;TZID=Asia/Shanghai:20251124T035900
 SUMMARY:「数据悬赏-实战模拟」第九期
-DESCRIPTION:https://www.bilibili.com/opus/1136081128984150017\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1136081128984150017\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-0452cbc6
@@ -1178,7 +1372,8 @@ DTSTAMP:20251224T003300Z
 DTSTART;TZID=Asia/Shanghai:20251217T100000
 DTEND;TZID=Asia/Shanghai:20251229T035900
 SUMMARY:「兔子小姐百分百」
-DESCRIPTION:https://www.bilibili.com/opus/1146931504864034834\n\n常规活动,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1146931504864034834\n\n常规活
+ 动,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-370166d1
@@ -1186,7 +1381,8 @@ DTSTAMP:20251224T003300Z
 DTSTART;TZID=Asia/Shanghai:20251126T110000
 DTEND;TZID=Asia/Shanghai:20251229T035900
 SUMMARY:「全新放送」第十期
-DESCRIPTION:https://www.bilibili.com/opus/1139142581712584710\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1139142581712584710\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-48c3ac8c
@@ -1194,7 +1390,8 @@ DTSTAMP:20251224T003300Z
 DTSTART;TZID=Asia/Shanghai:20251224T040000
 DTEND;TZID=Asia/Shanghai:20251229T035900
 SUMMARY:「数据悬赏-实战模拟」第十期
-DESCRIPTION:https://www.bilibili.com/opus/1149436329779527686\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1149436329779527686\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-50d5f4f5
@@ -1202,7 +1399,8 @@ DTSTAMP:20251224T003300Z
 DTSTART;TZID=Asia/Shanghai:20251217T100000
 DTEND;TZID=Asia/Shanghai:20251229T035900
 SUMMARY:「『嗯呢』从天降」第十二期
-DESCRIPTION:https://www.bilibili.com/opus/1146935370365009926\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1146935370365009926\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-60b9094f
@@ -1210,7 +1408,8 @@ DTSTAMP:20251224T003300Z
 DTSTART;TZID=Asia/Shanghai:20251128T100000
 DTEND;TZID=Asia/Shanghai:20251229T035900
 SUMMARY:「新黄金魔神战士」
-DESCRIPTION:https://www.bilibili.com/opus/1139795846222577671\n\n常规活动,战斗,邦布,剧情,名片
+DESCRIPTION:https://www.bilibili.com/opus/1139795846222577671\n\n常规活
+ 动,战斗,邦布,剧情,名片
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-7cfbe4aa
@@ -1218,7 +1417,8 @@ DTSTAMP:20251224T003300Z
 DTSTART;TZID=Asia/Shanghai:20251126T110000
 DTEND;TZID=Asia/Shanghai:20251229T035900
 SUMMARY:「『嗯呢』棋侠传」
-DESCRIPTION:https://www.bilibili.com/opus/1139138716235726873\n\n常规活动,邦布获取,联机挑战,剧情,策略,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1139138716235726873\n\n常规活
+ 动,邦布获取,联机挑战,剧情,策略,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-8a644a1b
@@ -1226,7 +1426,8 @@ DTSTAMP:20251224T003300Z
 DTSTART;TZID=Asia/Shanghai:20251203T100000
 DTEND;TZID=Asia/Shanghai:20251229T035900
 SUMMARY:「流光札记」
-DESCRIPTION:https://www.bilibili.com/opus/1141276321449508896\n\n常规活动,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1141276321449508896\n\n常规活
+ 动,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c292788f
@@ -1234,7 +1435,14 @@ DTSTAMP:20251225T003102Z
 DTSTART;TZID=Asia/Shanghai:20251219T203000
 DTEND;TZID=Asia/Shanghai:20251230T055900
 SUMMARY:2.5版本「虚狩加冕之时」预约活动
-DESCRIPTION:虚狩加冕之时，预约享好礼亲爱的绳匠，《绝区零》2.5版本「虚狩加冕之时」预约活动现已开启。游戏内签到活动「虚狩加冕之时」期间，累计登录7日即可获赠480菲林！网页内，预约新版本可得320菲林、游戏内纪念道具「小光来信」及称号「与光同行者」！参与网页内抽奖活动，更有机会得iPhone、游戏机、手办、菲林等奖励！\n\nhttps://t.bilibili.com/1070157858525413377\n\n网页活动,特殊活动,签到
+DESCRIPTION:虚狩加冕之时，预约享好礼亲爱的绳匠，《绝区
+ 零》2.5版本「虚狩加冕之时」预约活动现已开启。游戏
+ 内签到活动「虚狩加冕之时」期间，累计登录7日即可获
+ 赠480菲林！网页内，预约新版本可得320菲林、游戏内纪
+ 念道具「小光来信」及称号「与光同行者」！参与网页
+ 内抽奖活动，更有机会得iPhone、游戏机、手办、菲林等
+ 奖励！\n\nhttps://t.bilibili.com/1070157858525413377\n\n网页活动,
+ 特殊活动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-dd51d04a
@@ -1242,7 +1450,8 @@ DTSTAMP:20251224T003300Z
 DTSTART;TZID=Asia/Shanghai:20251208T100000
 DTEND;TZID=Asia/Shanghai:20251229T035900
 SUMMARY:「拟境序列对决」
-DESCRIPTION:https://www.bilibili.com/opus/1142756796681682979\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1142756796681682979\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-794c5db8
@@ -1250,7 +1459,8 @@ DTSTAMP:20251225T003102Z
 DTSTART;TZID=Asia/Shanghai:20251015T110000
 DTEND;TZID=Asia/Shanghai:20251230T055900
 SUMMARY:「调频回馈」
-DESCRIPTION:https://t.bilibili.com/1123205246519083026\n\n额外活动,时装获取,累消
+DESCRIPTION:https://t.bilibili.com/1123205246519083026\n\n额外活动,时
+ 装获取,累消
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-5672f242
@@ -1258,7 +1468,8 @@ DTSTAMP:20251229T003006Z
 DTSTART;TZID=Asia/Shanghai:20251230T110000
 DTEND;TZID=Asia/Shanghai:20260205T035900
 SUMMARY:「全新放送」第十一期
-DESCRIPTION:https://www.bilibili.com/opus/1151396123394441221\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1151396123394441221\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-72ba7989
@@ -1266,7 +1477,8 @@ DTSTAMP:20260206T005545Z
 DTSTART;TZID=Asia/Shanghai:20251230T110000
 DTEND;TZID=Asia/Shanghai:20260206T055900
 SUMMARY:「点映返礼」
-DESCRIPTION:https://t.bilibili.com/1123205246519083026\n\n额外活动,代理人获取,音擎获取,累充,名片,装饰
+DESCRIPTION:https://t.bilibili.com/1123205246519083026\n\n额外活动,代
+ 理人获取,音擎获取,累充,名片,装饰
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-b0879fc2
@@ -1274,7 +1486,8 @@ DTSTAMP:20260214T005408Z
 DTSTART;TZID=Asia/Shanghai:20251230T110000
 DTEND;TZID=Asia/Shanghai:20260324T055900
 SUMMARY:「特别访客」第二期
-DESCRIPTION:https://www.bilibili.com/opus/1151388392413462531\n\n额外活动,代理人获取
+DESCRIPTION:https://www.bilibili.com/opus/1151388392413462531\n\n额外活
+ 动,代理人获取
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f165df0b
@@ -1282,7 +1495,8 @@ DTSTAMP:20251229T003006Z
 DTSTART;TZID=Asia/Shanghai:20251230T110000
 DTEND;TZID=Asia/Shanghai:20260206T055900
 SUMMARY:「潜能预演·淬火新篇」
-DESCRIPTION:https://www.bilibili.com/opus/1151384526960721921\n\n特殊活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1151384526960721921\n\n特殊活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-225ac3ce
@@ -1290,7 +1504,12 @@ DTSTAMP:20251231T003241Z
 DTSTART;TZID=Asia/Shanghai:20251230T000000
 DTEND;TZID=Asia/Shanghai:20260206T055900
 SUMMARY:「集结委托：回归丽都」第五期
-DESCRIPTION:亲爱的绳匠，2.5版本「集结委托：回归丽都」活动现已开启。邀请好友回归游戏，最高可得740菲林！回归绳匠和流失绳匠绑定好友邀请码，可得60菲林！参与网页内抽奖活动，更有游戏手办、游戏机、周边、菲林等奖励你领取。\n\nhttps://www.bilibili.com/opus/1152043231052038148\n\n网页活动,回归
+DESCRIPTION:亲爱的绳匠，2.5版本「集结委托：回归丽都」活
+ 动现已开启。邀请好友回归游戏，最高可得740菲林！回
+ 归绳匠和流失绳匠绑定好友邀请码，可得60菲林！参与网
+ 页内抽奖活动，更有游戏手办、游戏机、周边、菲林等
+ 奖励你领取。\n\nhttps://www.bilibili.com/opus/1152043231052038148\n\
+ n网页活动,回归
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-3d47350f
@@ -1298,7 +1517,10 @@ DTSTAMP:20260101T003127Z
 DTSTART;TZID=Asia/Shanghai:20251230T120000
 DTEND;TZID=Asia/Shanghai:20260112T235900
 SUMMARY:2.5版本音乐平台H5活动
-DESCRIPTION:亲爱的绳匠：2.5版本「微光引灯时」音乐活动现已开启，参与活动即可领取限量菲林礼包。欢迎各位绳匠前往平台收听。\n\nhttps://t.bilibili.com/1152045522453790721\n\n网页活动,OST
+DESCRIPTION:亲爱的绳匠：2.5版本「微光引灯时」音乐活动现
+ 已开启，参与活动即可领取限量菲林礼包。欢迎各位绳
+ 匠前往平台收听。\n\nhttps://t.bilibili.com/1152045522453790721\n\n
+ 网页活动,OST
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-4a1ec745
@@ -1306,7 +1528,8 @@ DTSTAMP:20260203T004717Z
 DTSTART;TZID=Asia/Shanghai:20251231T100000
 DTEND;TZID=Asia/Shanghai:20260205T035900
 SUMMARY:「空明寻剑录」
-DESCRIPTION:https://www.bilibili.com/opus/1152130562767454212\n\n版本活动,常驻活动,音擎获取,剧情,战斗,探索
+DESCRIPTION:https://www.bilibili.com/opus/1152130562767454212\n\n版本活
+ 动,常驻活动,音擎获取,剧情,战斗,探索
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-9d679c68
@@ -1314,7 +1537,10 @@ DTSTAMP:20260101T003127Z
 DTSTART;TZID=Asia/Shanghai:20250605T120000
 DTEND;TZID=Asia/Shanghai:20250619T235900
 SUMMARY:仪玄EP《不及》H5活动
-DESCRIPTION:亲爱的绳匠：仪玄EP《不及》音乐活动现已开启，参与活动即可领取限量菲林礼包。欢迎各位绳匠前往平台收听。\n\nhttps://t.bilibili.com/1074863671607296000\n\n网页活动,OST
+DESCRIPTION:亲爱的绳匠：仪玄EP《不及》音乐活动现已开启
+ ，参与活动即可领取限量菲林礼包。欢迎各位绳匠前往
+ 平台收听。\n\nhttps://t.bilibili.com/1074863671607296000\n\n网页活
+ 动,OST
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-0879d43d
@@ -1322,7 +1548,8 @@ DTSTAMP:20260104T002955Z
 DTSTART;TZID=Asia/Shanghai:20260103T100000
 DTEND;TZID=Asia/Shanghai:20260122T035900
 SUMMARY:「连携调查：神之迷宫」
-DESCRIPTION:https://www.bilibili.com/opus/1152497782486990886\n\n常规活动,联机挑战,战斗,名片,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1152497782486990886\n\n常规活
+ 动,联机挑战,战斗,名片,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-56ecbab7
@@ -1330,7 +1557,8 @@ DTSTAMP:20260108T003615Z
 DTSTART;TZID=Asia/Shanghai:20260109T100000
 DTEND;TZID=Asia/Shanghai:20260126T035900
 SUMMARY:「潜影暗流交锋」
-DESCRIPTION:https://www.bilibili.com/opus/1155002607429746696\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1155002607429746696\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-5f6409fb
@@ -1338,7 +1566,8 @@ DTSTAMP:20260114T003737Z
 DTSTART;TZID=Asia/Shanghai:20260114T100000
 DTEND;TZID=Asia/Shanghai:20260202T035900
 SUMMARY:「心愿代投站」
-DESCRIPTION:https://www.bilibili.com/opus/1156861898750165000\n\n常规活动,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1156861898750165000\n\n常规活
+ 动,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1dcb57a7
@@ -1346,7 +1575,8 @@ DTSTAMP:20260120T003536Z
 DTSTART;TZID=Asia/Shanghai:20260121T100000
 DTEND;TZID=Asia/Shanghai:20260205T035900
 SUMMARY:「『嗯呢』从天降」第十三期
-DESCRIPTION:https://www.bilibili.com/opus/1159459495008534531\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1159459495008534531\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-e7550e37
@@ -1354,7 +1584,8 @@ DTSTAMP:20260120T003536Z
 DTSTART;TZID=Asia/Shanghai:20260121T100000
 DTEND;TZID=Asia/Shanghai:20260205T035900
 SUMMARY:「天使与缪斯妄想」
-DESCRIPTION:https://www.bilibili.com/opus/1159463360442400790\n\n常规活动,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1159463360442400790\n\n常规活
+ 动,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-7669d386
@@ -1362,7 +1593,8 @@ DTSTAMP:20260130T005047Z
 DTSTART;TZID=Asia/Shanghai:20260130T040000
 DTEND;TZID=Asia/Shanghai:20260204T035900
 SUMMARY:「数据悬赏-实战模拟」第十一期
-DESCRIPTION:https://www.bilibili.com/opus/1163174212209213445\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1163174212209213445\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6da3f635
@@ -1370,7 +1602,8 @@ DTSTAMP:20260203T004717Z
 DTSTART;TZID=Asia/Shanghai:20260130T100000
 DTEND;TZID=Asia/Shanghai:20260209T035900
 SUMMARY:「妄想天使训练中」
-DESCRIPTION:https://www.bilibili.com/opus/1163507276162531350\n\n网页活动,剧情,名片
+DESCRIPTION:https://www.bilibili.com/opus/1163507276162531350\n\n网页活
+ 动,剧情,名片
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f60a73e5
@@ -1378,7 +1611,8 @@ DTSTAMP:20260214T005408Z
 DTSTART;TZID=Asia/Shanghai:20260130T203000
 DTEND;TZID=Asia/Shanghai:20260324T065900
 SUMMARY:「『绳网会员』惊喜补给」
-DESCRIPTION:https://www.bilibili.com/opus/1163668992405012532\n\n特殊活动,任务
+DESCRIPTION:https://www.bilibili.com/opus/1163668992405012532\n\n特殊活
+ 动,任务
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-37fd5b4d
@@ -1386,7 +1620,8 @@ DTSTAMP:20260209T003642Z
 DTSTART;TZID=Asia/Shanghai:20260206T110000
 DTEND;TZID=Asia/Shanghai:20260323T035900
 SUMMARY:「妄想协鸣于此刻」
-DESCRIPTION:https://www.bilibili.com/opus/1165485763571220480\n\n版本活动,常驻活动,时装获取,剧情,音游,联机挑战
+DESCRIPTION:https://www.bilibili.com/opus/1165485763571220480\n\n版本活
+ 动,常驻活动,时装获取,剧情,音游,联机挑战
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-41a61699
@@ -1394,7 +1629,8 @@ DTSTAMP:20260206T005545Z
 DTSTART;TZID=Asia/Shanghai:20260206T110000
 DTEND;TZID=Asia/Shanghai:20260323T035900
 SUMMARY:「『妄想』特典」
-DESCRIPTION:https://www.bilibili.com/opus/1165787270291128356\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1165787270291128356\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-65cbd908
@@ -1402,7 +1638,8 @@ DTSTAMP:20260214T005408Z
 DTSTART;TZID=Asia/Shanghai:20260206T110000
 DTEND;TZID=Asia/Shanghai:20260324T055900
 SUMMARY:「潜能预演·落羽映霜」
-DESCRIPTION:https://www.bilibili.com/opus/1165497360038494209\n\n特殊活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1165497360038494209\n\n特殊活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-da8e3180
@@ -1418,7 +1655,8 @@ DTSTAMP:20260222T003538Z
 DTSTART;TZID=Asia/Shanghai:20260216T100000
 DTEND;TZID=Asia/Shanghai:20260224T035900
 SUMMARY:「『福』至沓来」
-DESCRIPTION:https://www.bilibili.com/opus/1168740489822732325\n\n常规活动,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1168740489822732325\n\n常规活
+ 动,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-6c327150
@@ -1434,7 +1672,8 @@ DTSTAMP:20260226T011150Z
 DTSTART;TZID=Asia/Shanghai:20251211T040000
 DTEND;TZID=Asia/Shanghai:20251216T035900
 SUMMARY:「先遣赏金-区域巡防」第十期
-DESCRIPTION:https://t.bilibili.com/1144612222556700673\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1144612222556700673\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-985223b1
@@ -1442,7 +1681,8 @@ DTSTAMP:20260226T011150Z
 DTSTART;TZID=Asia/Shanghai:20260116T040000
 DTEND;TZID=Asia/Shanghai:20260121T035900
 SUMMARY:「先遣赏金-区域巡防」第十一期
-DESCRIPTION:https://t.bilibili.com/1157600203627298819\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1157600203627298819\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-a844cf69
@@ -1450,7 +1690,8 @@ DTSTAMP:20260226T011150Z
 DTSTART;TZID=Asia/Shanghai:20260225T040000
 DTEND;TZID=Asia/Shanghai:20260302T035900
 SUMMARY:「先遣赏金-区域巡防」第十二期
-DESCRIPTION:https://t.bilibili.com/1172814695802863649\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1172814695802863649\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-30b09303
@@ -1458,7 +1699,8 @@ DTSTAMP:20260303T005516Z
 DTSTART;TZID=Asia/Shanghai:20260304T100000
 DTEND;TZID=Asia/Shanghai:20260323T035900
 SUMMARY:「『嗯呢』应援礼」
-DESCRIPTION:https://www.bilibili.com/opus/1175048937762979842\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1175048937762979842\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-42f3c3d8
@@ -1466,7 +1708,8 @@ DTSTAMP:20260303T005516Z
 DTSTART;TZID=Asia/Shanghai:20260304T100000
 DTEND;TZID=Asia/Shanghai:20260323T035900
 SUMMARY:「引力映叙时光」
-DESCRIPTION:https://www.bilibili.com/opus/1175045072285073411\n\n常规活动,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1175045072285073411\n\n常规活
+ 动,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-389fad36
@@ -1474,7 +1717,8 @@ DTSTAMP:20260310T010027Z
 DTSTART;TZID=Asia/Shanghai:20260309T100000
 DTEND;TZID=Asia/Shanghai:20260323T035900
 SUMMARY:「咔嚓！虚境大作战」
-DESCRIPTION:https://www.bilibili.com/opus/1176525547544510502\n\n常规活动,战斗,拍照
+DESCRIPTION:https://www.bilibili.com/opus/1176525547544510502\n\n常规活
+ 动,战斗,拍照
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-aa10fa92
@@ -1482,7 +1726,8 @@ DTSTAMP:20260323T003656Z
 DTSTART;TZID=Asia/Shanghai:20260316T040000
 DTEND;TZID=Asia/Shanghai:20260323T035900
 SUMMARY:「满分集卡专家」
-DESCRIPTION:https://www.bilibili.com/opus/1176525547544510502\n\n常规活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1176525547544510502\n\n常规活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1c485b93
@@ -1490,7 +1735,8 @@ DTSTAMP:20260324T005919Z
 DTSTART;TZID=Asia/Shanghai:20260325T100000
 DTEND;TZID=Asia/Shanghai:20260505T035900
 SUMMARY:「滚烫寻鲜记」
-DESCRIPTION:https://www.bilibili.com/opus/1182849457393238032\n\n版本活动,常驻活动,剧情,音擎获取
+DESCRIPTION:https://www.bilibili.com/opus/1182849457393238032\n\n版本活
+ 动,常驻活动,剧情,音擎获取
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-66641e9a
@@ -1498,7 +1744,8 @@ DTSTAMP:20260324T005919Z
 DTSTART;TZID=Asia/Shanghai:20260324T110000
 DTEND;TZID=Asia/Shanghai:20260505T035900
 SUMMARY:「全新放送」第十二期
-DESCRIPTION:https://www.bilibili.com/opus/1182861053786062872\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1182861053786062872\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-e944bfe8
@@ -1506,7 +1753,8 @@ DTSTAMP:20260408T010504Z
 DTSTART;TZID=Asia/Shanghai:20260403T100000
 DTEND;TZID=Asia/Shanghai:20260420T035900
 SUMMARY:「灾潮特遣分队」
-DESCRIPTION:https://www.bilibili.com/opus/1186189223937441816\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1186189223937441816\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-e55a6c3b
@@ -1514,7 +1762,8 @@ DTSTAMP:20260410T011234Z
 DTSTART;TZID=Asia/Shanghai:20260410T040000
 DTEND;TZID=Asia/Shanghai:20260415T035900
 SUMMARY:「先遣赏金-区域巡防」第十三期
-DESCRIPTION:https://t.bilibili.com/1172814695802863649\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1172814695802863649\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-08bf0e50
@@ -1522,7 +1771,8 @@ DTSTAMP:20260504T005628Z
 DTSTART;TZID=Asia/Shanghai:20260415T100000
 DTEND;TZID=Asia/Shanghai:20260505T035900
 SUMMARY:「老朋友，新委托！」
-DESCRIPTION:https://www.bilibili.com/opus/1191013331227377670\n\n常规活动,剧情,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1191013331227377670\n\n常规活
+ 动,剧情,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-aae64ec2
@@ -1530,7 +1780,8 @@ DTSTAMP:20260415T011523Z
 DTSTART;TZID=Asia/Shanghai:20260415T100000
 DTEND;TZID=Asia/Shanghai:20260505T035900
 SUMMARY:「『嗯呢』从天降」第十四期
-DESCRIPTION:https://www.bilibili.com/opus/1159459495008534531\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1159459495008534531\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c42d924e
@@ -1538,7 +1789,8 @@ DTSTAMP:20260430T014240Z
 DTSTART;TZID=Asia/Shanghai:20260422T100000
 DTEND;TZID=Asia/Shanghai:20260505T035900
 SUMMARY:「冒险影像定格帧」
-DESCRIPTION:https://www.bilibili.com/opus/1193232111322005527\n\n常规活动,解谜
+DESCRIPTION:https://www.bilibili.com/opus/1193232111322005527\n\n常规活
+ 动,解谜
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-467f3f5e
@@ -1546,7 +1798,8 @@ DTSTAMP:20260504T005628Z
 DTSTART;TZID=Asia/Shanghai:20260429T040000
 DTEND;TZID=Asia/Shanghai:20260504T035900
 SUMMARY:「数据悬赏-实战模拟」第十二期
-DESCRIPTION:https://www.bilibili.com/opus/1195829707541577734\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1195829707541577734\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-8c0045c8
@@ -1554,7 +1807,8 @@ DTSTAMP:20260504T005628Z
 DTSTART;TZID=Asia/Shanghai:20260429T100000
 DTEND;TZID=Asia/Shanghai:20260513T035900
 SUMMARY:「出击！差评大作战」
-DESCRIPTION:https://www.bilibili.com/opus/1195825842054234115\n\n常规活动,模拟
+DESCRIPTION:https://www.bilibili.com/opus/1195825842054234115\n\n常规活
+ 动,模拟
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-b9075fec
@@ -1562,7 +1816,8 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260507T100000
 DTEND;TZID=Asia/Shanghai:20260615T035900
 SUMMARY:「游乐岛拯救计划」
-DESCRIPTION:https://www.bilibili.com/opus/1198883429321539592\n\n版本活动,邦布,搜打撤,战斗,剧情,邦布获取
+DESCRIPTION:https://www.bilibili.com/opus/1198883429321539592\n\n版本活
+ 动,邦布,搜打撤,战斗,剧情,邦布获取
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-0b619c0c
@@ -1570,7 +1825,8 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260610T040000
 DTEND;TZID=Asia/Shanghai:20260615T035900
 SUMMARY:「数据悬赏-实战模拟」第十三期
-DESCRIPTION:https://www.bilibili.com/opus/1211407553930461200\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1211407553930461200\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-0df95c09
@@ -1578,7 +1834,8 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260513T100000
 DTEND;TZID=Asia/Shanghai:20260601T035900
 SUMMARY:「极限裁决试炼」
-DESCRIPTION:https://www.bilibili.com/opus/1201017169029103616\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1201017169029103616\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1893c0cd
@@ -1586,7 +1843,12 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260606T200000
 DTEND;TZID=Asia/Shanghai:20260717T055900
 SUMMARY:「回归丽都：共启新章」
-DESCRIPTION:亲爱的绳匠，3.0版本「回归丽都：共启新章」网页活动现已开启。邀请好友回归或注册游戏，最高可得340菲林！新手绳匠、回归绳匠和流失绳匠绑定好友邀请码，可得60菲林！参与网页内抽奖活动，更可赢取游戏手办、游戏机、周边、菲林等奖励。\n\nhttps://www.bilibili.com/opus/1210789179576811572\n\n网页活动,回归
+DESCRIPTION:亲爱的绳匠，3.0版本「回归丽都：共启新章」网
+ 页活动现已开启。邀请好友回归或注册游戏，最高可得34
+ 0菲林！新手绳匠、回归绳匠和流失绳匠绑定好友邀请码
+ ，可得60菲林！参与网页内抽奖活动，更可赢取游戏手办
+ 、游戏机、周边、菲林等奖励。\n\nhttps://www.bilibili.com/opu
+ s/1210789179576811572\n\n网页活动,回归
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-2b7abdc8
@@ -1594,7 +1856,8 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260506T110000
 DTEND;TZID=Asia/Shanghai:20260616T035900
 SUMMARY:「全新放送」第十三期
-DESCRIPTION:https://www.bilibili.com/opus/1198794523484880903\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1198794523484880903\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-5277755e
@@ -1602,7 +1865,8 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260520T040000
 DTEND;TZID=Asia/Shanghai:20260525T035900
 SUMMARY:「先遣赏金-区域巡防」第十四期
-DESCRIPTION:https://t.bilibili.com/1203614765288521745\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1203614765288521745\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-b07819f2
@@ -1610,7 +1874,8 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260527T100000
 DTEND;TZID=Asia/Shanghai:20260615T035900
 SUMMARY:「『灵魂』画手侧写簿」
-DESCRIPTION:https://www.bilibili.com/opus/1206305132771278857\n\n常规活动,邦布,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1206305132771278857\n\n常规活
+ 动,邦布,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-c5788b85
@@ -1618,7 +1883,8 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260527T100000
 DTEND;TZID=Asia/Shanghai:20260616T035900
 SUMMARY:「『嗯呢』从天降」第十五期
-DESCRIPTION:https://www.bilibili.com/opus/1206312863715557380\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1206312863715557380\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-e9c6ed2b
@@ -1626,7 +1892,8 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260601T100000
 DTEND;TZID=Asia/Shanghai:20260615T035900
 SUMMARY:「走近丽都异闻」
-DESCRIPTION:https://www.bilibili.com/opus/1207704433117364278\n\n常规活动,模拟,名片
+DESCRIPTION:https://www.bilibili.com/opus/1207704433117364278\n\n常规活
+ 动,模拟,名片
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-f6e015ee
@@ -1634,7 +1901,8 @@ DTSTAMP:20260615T012345Z
 DTSTART;TZID=Asia/Shanghai:20260606T100000
 DTEND;TZID=Asia/Shanghai:20260617T035900
 SUMMARY:「早安，罗斯凯利法」
-DESCRIPTION:https://www.bilibili.com/opus/1210634459805646882\n\n网页活动,剧情,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1210634459805646882\n\n网页活
+ 动,剧情,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-9633c5b7
@@ -1642,7 +1910,8 @@ DTSTAMP:20260616T035057Z
 DTSTART;TZID=Asia/Shanghai:20260617T110000
 DTEND;TZID=Asia/Shanghai:20260729T055900
 SUMMARY:「天枢情报图册」
-DESCRIPTION:https://www.bilibili.com/opus/1214105652362739744\n\n常规活动,探索
+DESCRIPTION:https://www.bilibili.com/opus/1214105652362739744\n\n常规活
+ 动,探索
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-9c57a4ad
@@ -1650,7 +1919,8 @@ DTSTAMP:20260616T035057Z
 DTSTART;TZID=Asia/Shanghai:20260617T110000
 DTEND;TZID=Asia/Shanghai:20260728T035900
 SUMMARY:「全新放送」第十四期
-DESCRIPTION:https://www.bilibili.com/opus/1214028342999646216\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1214028342999646216\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-13299af7
@@ -1658,7 +1928,8 @@ DTSTAMP:20260729T013812Z
 DTSTART;TZID=Asia/Shanghai:20260617T110000
 DTEND;TZID=Asia/Shanghai:20260729T055900
 SUMMARY:「邦邦！天才与奇迹芯片」
-DESCRIPTION:https://www.bilibili.com/opus/1214472872078082055\n\n常驻活动,版本活动,剧情,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1214472872078082055\n\n常驻活
+ 动,版本活动,剧情,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-959beaaa
@@ -1666,7 +1937,8 @@ DTSTAMP:20260618T022355Z
 DTSTART;TZID=Asia/Shanghai:20260617T110000
 DTEND;TZID=Asia/Shanghai:20260729T055900
 SUMMARY:「纪念臻礼」
-DESCRIPTION:https://www.bilibili.com/opus/1214476737548648450\n\n额外活动,无
+DESCRIPTION:https://www.bilibili.com/opus/1214476737548648450\n\n额外活
+ 动,无
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-38526f7d
@@ -1674,7 +1946,8 @@ DTSTAMP:20260708T020337Z
 DTSTART;TZID=Asia/Shanghai:20260708T100000
 DTEND;TZID=Asia/Shanghai:20260727T035900
 SUMMARY:「艺术就是邦布！」
-DESCRIPTION:https://www.bilibili.com/opus/1221894575584444434\n\n常规活动,材料
+DESCRIPTION:https://www.bilibili.com/opus/1221894575584444434\n\n常规活
+ 动,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-3de9b019
@@ -1682,7 +1955,8 @@ DTSTAMP:20260708T020337Z
 DTSTART;TZID=Asia/Shanghai:20260702T040000
 DTEND;TZID=Asia/Shanghai:20260707T035900
 SUMMARY:「先遣赏金-区域巡防」第十五期
-DESCRIPTION:https://t.bilibili.com/1219946378420027410\n\n特殊活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1219946378420027410\n\n特殊活动,战
+ 斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-900c0aa0
@@ -1690,7 +1964,8 @@ DTSTAMP:20260708T020337Z
 DTSTART;TZID=Asia/Shanghai:20260703T100000
 DTEND;TZID=Asia/Shanghai:20260720T035900
 SUMMARY:「跛脚乌鸦奇闻录」
-DESCRIPTION:https://www.bilibili.com/opus/1219950243887448067\n\n常规活动,剧情
+DESCRIPTION:https://www.bilibili.com/opus/1219950243887448067\n\n常规活
+ 动,剧情
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-a076c05c
@@ -1698,7 +1973,8 @@ DTSTAMP:20260708T020337Z
 DTSTART;TZID=Asia/Shanghai:20260708T100000
 DTEND;TZID=Asia/Shanghai:20260728T035900
 SUMMARY:「『嗯呢』从天降」第十六期
-DESCRIPTION:https://www.bilibili.com/opus/1221890710132752441\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1221890710132752441\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-b05e1089
@@ -1706,7 +1982,8 @@ DTSTAMP:20260729T013812Z
 DTSTART;TZID=Asia/Shanghai:20260626T100000
 DTEND;TZID=Asia/Shanghai:20260727T035900
 SUMMARY:「集结！模考逆袭计划」
-DESCRIPTION:https://www.bilibili.com/opus/1217344916708917256\n\n版本活动,音擎获取
+DESCRIPTION:https://www.bilibili.com/opus/1217344916708917256\n\n版本活
+ 动,音擎获取
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-dfae0882
@@ -1714,7 +1991,8 @@ DTSTAMP:20261005T032046Z
 DTSTART;TZID=Asia/Shanghai:20260619T100000
 DTEND;TZID=Asia/Shanghai:20260713T035900
 SUMMARY:「锋芒契影协战」
-DESCRIPTION:https://www.bilibili.com/opus/1215126890405167145\n\n常规活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1215126890405167145\n\n常规活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1b92011f
@@ -1722,7 +2000,14 @@ DTSTAMP:20260724T014226Z
 DTSTART;TZID=Asia/Shanghai:20260717T200000
 DTEND;TZID=Asia/Shanghai:20260909T055900
 SUMMARY:「初代虚狩，回归」
-DESCRIPTION:亲爱的绳匠，《绝区零》3.1版本「初代虚狩，回归」预约&回归活动现已开启。网页内，参与预约活动可得160菲林和游戏内纪念名片！邀请好友回归或注册游戏，最高可得340菲林！游戏内签到活动「初代虚狩，回归」期间，累计登录7日即可获赠480菲林！参与网页内抽奖活动，赢取iPhone、游戏主机、手办、菲林等奖励~\n\nhttps://www.bilibili.com/opus/1226009156393107459\n\n网页活动,特殊活动,回归,签到
+DESCRIPTION:亲爱的绳匠，《绝区零》3.1版本「初代虚狩，回
+ 归」预约&回归活动现已开启。网页内，参与预约活动可
+ 得160菲林和游戏内纪念名片！邀请好友回归或注册游戏
+ ，最高可得340菲林！游戏内签到活动「初代虚狩，回归
+ 」期间，累计登录7日即可获赠480菲林！参与网页内抽奖
+ 活动，赢取iPhone、游戏主机、手办、菲林等奖励~\n\nhttps:
+ //www.bilibili.com/opus/1226009156393107459\n\n网页活动,特殊活动,
+ 回归,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-bc4c8569
@@ -1730,7 +2015,8 @@ DTSTAMP:20260724T014226Z
 DTSTART;TZID=Asia/Shanghai:20260722T040000
 DTEND;TZID=Asia/Shanghai:20260727T035900
 SUMMARY:「数据悬赏-实战模拟」第十四期
-DESCRIPTION:https://www.bilibili.com/opus/1226993131226923046\n\n特殊活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1226993131226923046\n\n特殊活
+ 动,战斗,材料
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1eb794ad
@@ -1738,7 +2024,8 @@ DTSTAMP:20260728T014539Z
 DTSTART;TZID=Asia/Shanghai:20260729T110000
 DTEND;TZID=Asia/Shanghai:20260909T055900
 SUMMARY:「点映返礼」第二期
-DESCRIPTION:https://t.bilibili.com/1229613920319176745\n\n额外活动,周年活动,代理人获取,音擎获取,累充,名片,装饰
+DESCRIPTION:https://t.bilibili.com/1229613920319176745\n\n额外活动,周
+ 年活动,代理人获取,音擎获取,累充,名片,装饰
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-9fa0dd97
@@ -1746,7 +2033,8 @@ DTSTAMP:20260728T014539Z
 DTSTART;TZID=Asia/Shanghai:20260729T110000
 DTEND;TZID=Asia/Shanghai:20260909T055900
 SUMMARY:「玛瑟尔周年馈礼」
-DESCRIPTION:https://www.bilibili.com/opus/1229617785749897216\n\n额外活动,周年活动,代理人获取,音擎获取
+DESCRIPTION:https://www.bilibili.com/opus/1229617785749897216\n\n额外活
+ 动,周年活动,代理人获取,音擎获取
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-1468d1a7
@@ -1754,7 +2042,8 @@ DTSTAMP:20260729T013812Z
 DTSTART;TZID=Asia/Shanghai:20260729T110000
 DTEND;TZID=Asia/Shanghai:20260909T055900
 SUMMARY:「潜能预演·狩猎游戏」
-DESCRIPTION:https://www.bilibili.com/opus/1229988870932660231\n\n特殊活动,战斗
+DESCRIPTION:https://www.bilibili.com/opus/1229988870932660231\n\n特殊活
+ 动,战斗
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-7d309a82
@@ -1762,7 +2051,8 @@ DTSTAMP:20260729T013812Z
 DTSTART;TZID=Asia/Shanghai:20260729T110000
 DTEND;TZID=Asia/Shanghai:20260908T035900
 SUMMARY:「云端礼赠」
-DESCRIPTION:https://www.bilibili.com/opus/1229977274527252505\n\n额外活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1229977274527252505\n\n额外活
+ 动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-d08f89e4
@@ -1770,7 +2060,8 @@ DTSTAMP:20260907T020809Z
 DTSTART;TZID=Asia/Shanghai:20260729T110000
 DTEND;TZID=Asia/Shanghai:20260907T035900
 SUMMARY:「恰浪花逐夏而至」
-DESCRIPTION:https://www.bilibili.com/opus/1230066180361814017\n\n版本活动,常驻活动,剧情,时装获取,名片,模拟
+DESCRIPTION:https://www.bilibili.com/opus/1230066180361814017\n\n版本活
+ 动,常驻活动,剧情,时装获取,名片,模拟
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-ca57b3bc
@@ -1778,7 +2069,8 @@ DTSTAMP:20260730T013522Z
 DTSTART;TZID=Asia/Shanghai:20260729T110000
 DTEND;TZID=Asia/Shanghai:20260909T055900
 SUMMARY:「法厄同年度大揭秘」
-DESCRIPTION:https://www.bilibili.com/opus/1230317435934998536\n\n周年活动,网页活动,无
+DESCRIPTION:https://www.bilibili.com/opus/1230317435934998536\n\n周年活
+ 动,网页活动,无
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-772194c3
@@ -1786,7 +2078,8 @@ DTSTAMP:20260808T005722Z
 DTSTART;TZID=Asia/Shanghai:20260807T100000
 DTEND;TZID=Asia/Shanghai:20260824T035900
 SUMMARY:「咔嚓！焦点对决！」
-DESCRIPTION:https://www.bilibili.com/opus/1233023265352450069\n\n常规活动,战斗,拍照
+DESCRIPTION:https://www.bilibili.com/opus/1233023265352450069\n\n常规活
+ 动,战斗,拍照
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-4158e975
@@ -1794,7 +2087,8 @@ DTSTAMP:20260820T005148Z
 DTSTART;TZID=Asia/Shanghai:20260819T100000
 DTEND;TZID=Asia/Shanghai:20260908T035900
 SUMMARY:「『嗯呢』大派送！」
-DESCRIPTION:https://www.bilibili.com/opus/1237406708959019058\n\n额外活动,周年活动,签到
+DESCRIPTION:https://www.bilibili.com/opus/1237406708959019058\n\n额外活
+ 动,周年活动,签到
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-572749c1
@@ -1802,7 +2096,8 @@ DTSTAMP:20260820T005148Z
 DTSTART;TZID=Asia/Shanghai:20260812T040000
 DTEND;TZID=Asia/Shanghai:20260817T035900
 SUMMARY:「深度巡防-三倍赏金」
-DESCRIPTION:https://t.bilibili.com/1234785919943311364\n\n特殊活动,周年活动,战斗,材料,驱动盘
+DESCRIPTION:https://t.bilibili.com/1234785919943311364\n\n特殊活动,周
+ 年活动,战斗,材料,驱动盘
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-e48d87f6
@@ -1810,7 +2105,8 @@ DTSTAMP:20260820T005148Z
 DTSTART;TZID=Asia/Shanghai:20260819T100000
 DTEND;TZID=Asia/Shanghai:20260907T035900
 SUMMARY:「咔滋酥脆出餐计划」
-DESCRIPTION:https://www.bilibili.com/opus/1237410574403371030\n\n特殊活动,模拟,联动
+DESCRIPTION:https://www.bilibili.com/opus/1237410574403371030\n\n特殊活
+ 动,模拟,联动
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-5760f1a9
@@ -1818,7 +2114,8 @@ DTSTAMP:20260907T020809Z
 DTSTART;TZID=Asia/Shanghai:20260828T100000
 DTEND;TZID=Asia/Shanghai:20260914T035900
 SUMMARY:「叮咚！见习邮差派件中」
-DESCRIPTION:https://www.bilibili.com/opus/1240723282727010308\n\n常规活动,邦布
+DESCRIPTION:https://www.bilibili.com/opus/1240723282727010308\n\n常规活
+ 动,邦布
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-fa1d9dbb
@@ -1826,7 +2123,8 @@ DTSTAMP:20260907T020809Z
 DTSTART;TZID=Asia/Shanghai:20260824T100000
 DTEND;TZID=Asia/Shanghai:20260907T035900
 SUMMARY:「极危通缉与悠游假期」
-DESCRIPTION:https://www.bilibili.com/opus/1238871722322558998\n\n常规活动,剧情,拍照
+DESCRIPTION:https://www.bilibili.com/opus/1238871722322558998\n\n常规活
+ 动,剧情,拍照
 END:VEVENT
 BEGIN:VEVENT
 UID:zzz-event-fdb3fbc6
@@ -1834,6 +2132,34 @@ DTSTAMP:20260907T020809Z
 DTSTART;TZID=Asia/Shanghai:20250902T040000
 DTEND;TZID=Asia/Shanghai:20250907T035900
 SUMMARY:「实战特训-三倍悬赏」第二期
-DESCRIPTION:https://www.bilibili.com/opus/1242578708544356368\n\n特殊活动,周年活动,战斗,材料
+DESCRIPTION:https://www.bilibili.com/opus/1242578708544356368\n\n特殊活
+ 动,周年活动,战斗,材料
+END:VEVENT
+BEGIN:VEVENT
+UID:zzz-event-71433cee
+DTSTAMP:20261230T060514Z
+DTSTART;TZID=Asia/Shanghai:20260909T110000
+DTEND;TZID=Asia/Shanghai:20261021T055900
+SUMMARY:「潜能预演·烈火重锤」
+DESCRIPTION:https://www.bilibili.com/opus/1245562851882434566\n\n特殊活
+ 动,战斗
+END:VEVENT
+BEGIN:VEVENT
+UID:zzz-event-98352e2e
+DTSTAMP:20261230T060514Z
+DTSTART;TZID=Asia/Shanghai:20260909T110000
+DTEND;TZID=Asia/Shanghai:20261130T035900
+SUMMARY:「天使应援大作战」
+DESCRIPTION:https://www.bilibili.com/opus/1245188642098380838\n\n额外活
+ 动,时装获取
+END:VEVENT
+BEGIN:VEVENT
+UID:zzz-event-f3c961ea
+DTSTAMP:20261230T060514Z
+DTSTART;TZID=Asia/Shanghai:20260909T110000
+DTEND;TZID=Asia/Shanghai:20261020T035900
+SUMMARY:「全新放送」第十五期
+DESCRIPTION:https://www.bilibili.com/opus/1245566717300572165\n\n额外活
+ 动,签到
 END:VEVENT
 END:VCALENDAR

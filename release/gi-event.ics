@@ -1994,17 +1994,6 @@ DESCRIPTION:稻妻的花匠咲耶为了推广自己的「咲耶花屋」，
  ticle/11816770\n\n常规活动,种植
 END:VEVENT
 BEGIN:VEVENT
-UID:gi-event-8bfe3b66
-DTSTAMP:20250905T201015Z
-DTSTART;TZID=Asia/Shanghai:20220804T180000
-DTEND;TZID=Asia/Shanghai:20220815T115900
-SUMMARY:「追想练行」
-DESCRIPTION:多种冒险历练交织而成的幻境悄然出现在了金苹
- 果群岛的某地。迎接幻境中的挑战，将冒险所需的技巧
- 锤炼至极点吧！\n\nhttps://t.bilibili.com/689663170976940057\n\n常
- 规活动,联机挑战
-END:VEVENT
-BEGIN:VEVENT
 UID:gi-event-8c30ea43
 DTSTAMP:20250905T021558Z
 DTSTART;TZID=Asia/Shanghai:20221125T180000
@@ -5014,5 +5003,14 @@ DESCRIPTION:重返枫丹时，你们遇见了两位映影行业的老朋友
  ，她们正在研究某种实用性极佳的「图形对抗」逻辑…\n
  \nhttps://wiki.biligame.com/ys/%E3%80%8C%E8%AF%A6%E5%AF%BB%E6%AE%8A%E5%BC%
  82%E4%B9%8B%E7%90%86%E3%80%8D\n\n常规活动
+END:VEVENT
+BEGIN:VEVENT
+UID:gi-event-bedbe41a
+DTSTAMP:20261230T060511Z
+DTSTART;TZID=Asia/Shanghai:20261228T200000
+DTEND;TZID=Asia/Shanghai:20270115T115900
+SUMMARY:「暖冬欢趣乐园游」
+DESCRIPTION:https://t.bilibili.com/1286366759192887305\n\n特殊活动,千
+ 星奇域
 END:VEVENT
 END:VCALENDAR

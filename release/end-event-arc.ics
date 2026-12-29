@@ -1970,4 +1970,36 @@ DTSTART;VALUE=DATE:20270107
 SUMMARY:[结束] 行军者的报到
 CATEGORIES:馈赠活动
 END:VEVENT
+BEGIN:VEVENT
+UID:end-event-arc-activity_checkin_v1d7_end-start
+DTSTAMP:20261230T060713Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:[开始] 苍白异动签到
+DESCRIPTION:「苍白的终结者」版本即将开放，参与签到累计
+ 可领取基础寻访凭证×2和嵌晶玉×500等奖励。
+CATEGORIES:限时签到
+END:VEVENT
+BEGIN:VEVENT
+UID:end-event-arc-activity_checkin_v1d7_end-end
+DTSTAMP:20261230T060713Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:[结束] 苍白异动签到
+DESCRIPTION:「苍白的终结者」版本即将开放，参与签到累计
+ 可领取基础寻访凭证×2和嵌晶玉×500等奖励。
+CATEGORIES:限时签到
+END:VEVENT
+BEGIN:VEVENT
+UID:end-event-arc-activity_pristine_access_v1d7-start
+DTSTAMP:20261230T060713Z
+DTSTART;VALUE=DATE:20261227
+SUMMARY:[开始] 周年庆典月卡
+CATEGORIES:赠礼活动
+END:VEVENT
+BEGIN:VEVENT
+UID:end-event-arc-activity_pristine_access_v1d7-end
+DTSTAMP:20261230T060713Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:[结束] 周年庆典月卡
+CATEGORIES:赠礼活动
+END:VEVENT
 END:VCALENDAR
