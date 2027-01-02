@@ -72,11 +72,9 @@ async function getAllEvents(server: ServerEnum): Promise<EventType[]> {
   // 感谢伟大的 SchaleDB!
   const eventData = await retryFetch(
     `https://schaledb.com/data/${_server}/events.min.json`,
-    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as EventData;
   const localizationData = await retryFetch(
     `https://schaledb.com/data/${_server}/localization.min.json`,
-    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as LocalizationData;
 
   const processor = _getProcessor(server);
@@ -183,7 +181,6 @@ async function getAllRaidSeasons(server: ServerEnum): Promise<EventType[]> {
 
   const seasonData = await retryFetch(
     `https://schaledb.com/data/${_server}/raids.min.json`,
-    { signal: () => AbortSignal.timeout(30_000) },
   ).then((res) => res.json()) as SeasonData;
 
   const result: EventType[] = [];

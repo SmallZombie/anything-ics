@@ -491,7 +491,12 @@ function retryFetch(
   input: string | URL | Request,
   init?: Omit<RequestInit, 'signal'> & { signal?: () => AbortSignal },
 ): Promise<Response> {
-  return retryCall(() => fetch(input, { ...init, signal: init?.signal?.() }));
+  return retryCall(() =>
+    fetch(input, {
+      ...init,
+      signal: init?.signal?.() ?? AbortSignal.timeout(30_000),
+    })
+  );
 }
 
 /**
