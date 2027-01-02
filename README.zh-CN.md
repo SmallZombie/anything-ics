@@ -35,6 +35,12 @@
 - 明日方舟:终末地生日 (end-birthday)
 - 明日方舟:终末地活动 (end-event)
 - 明日方舟:终末地活动·关键日 (end-event-arc)
+- 星塔旅人生日 (ss-birthday-cn)
+- 星塔旅人生日 (ss-birthday-en)
+- 星塔旅人生日 (ss-birthday-jp)
+- 星塔旅人活动 (ss-event-cn)
+- 星塔旅人活动 (ss-event-en)
+- 星塔旅人活动 (ss-event-jp)
 
 带 `-arc` 后缀的日历是活动日历的精简版，只标记每场活动的开始日和结束日（单日全天事件），不标注整个活动持续期间。
 

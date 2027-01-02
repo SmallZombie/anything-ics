@@ -13,6 +13,8 @@
     "ww-event": "deno run --allow-read --allow-write --allow-net --allow-env ./src/ww-event/main.ts",
     "end-birthday": "deno run --allow-read --allow-write --allow-net --allow-env ./src/end-birthday/main.ts",
     "end-event": "deno run --allow-read --allow-write --allow-net --allow-env ./src/end-event/main.ts",
+    "ss-birthday": "deno run --allow-read --allow-write --allow-net --allow-env ./src/ss-birthday/main.ts",
+    "ss-event": "deno run --allow-read --allow-write --allow-net --allow-env ./src/ss-event/main.ts",
     "generate-arc": "deno run --allow-read --allow-write ./src/arc/main.ts"
   },
   "imports": {

@@ -98,6 +98,9 @@ const CALENDAR_META: Record<string, string> = {
   'ba-event-cn': '蔚蓝档案国服活动·关键日',
   'ww-event': '鸣潮活动·关键日',
   'end-event': '明日方舟终末地活动·关键日',
+  'ss-event-cn': '星塔旅人活动·关键日',
+  'ss-event-en': '星塔旅人活动·关键日',
+  'ss-event-jp': '星塔旅人活动·关键日',
 };
 
 function getICS(moduleName: string): Vcalendar {

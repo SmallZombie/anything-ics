@@ -71,6 +71,14 @@ jobs:
         run: deno task end-event
         continue-on-error: true
 
+      - name: Run Stella Sora Birthday task
+        run: deno task ss-birthday
+        continue-on-error: true
+
+      - name: Run Stella Sora Event task
+        run: deno task ss-event
+        continue-on-error: true
+
       - name: Generate arc calendars
         run: deno task generate-arc
 
