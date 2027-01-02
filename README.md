@@ -41,9 +41,9 @@ All calendars provide ICS files. Calendars without the `-arc` suffix also provid
 - StellaSora Event (ss-event-cn)
 - StellaSora Event (ss-event-en)
 - StellaSora Event (ss-event-jp)
-- StellaSora Event Event Key Dates (end-event-cn-arc)
-- StellaSora Event Event Key Dates (end-event-en-arc)
-- StellaSora Event Event Key Dates (end-event-jp-arc)
+- StellaSora Event Key Dates (end-event-cn-arc)
+- StellaSora Event Key Dates (end-event-en-arc)
+- StellaSora Event Key Dates (end-event-jp-arc)
 
 Calendars with the `-arc` suffix are a condensed version of the event calendars, marking only the start day and end day of each event (as single all-day events) instead of the entire event duration.
 
